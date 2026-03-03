@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Korpus Cleaner</title>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg: #f5f4f0;
+      --white: #ffffff;
+      --ink: #111110;
+      --sub: #6b6b65;
+      --accent: #5b4fff;
+      --accent-light: #ede9ff;
+      --accent-glow: rgba(91,79,255,0.15);
+      --green: #1cb97a;
+      --red: #f04f44;
+      --border: #e5e4df;
+      --shadow-lg: 0 8px 40px rgba(0,0,0,0.1), 0 2px 8px rgba(0,0,0,0.06);
+    }
+
+    body {
+      background: var(--bg);
+      font-family: 'Outfit', sans-serif;
+      font-weight: 400;
+      color: var(--ink);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 40px 20px;
+    }
+
+    body::before, body::after {
+      content: '';
+      position: fixed;
+      border-radius: 50%;
+      filter: blur(80px);
+      z-index: 0;
+      pointer-events: none;
+    }
+    body::before {
+      width: 500px; height: 500px;
+      background: radial-gradient(circle, rgba(91,79,255,0.12), transparent 70%);
+      top: -100px; right: -100px;
+    }
+    body::after {
+      width: 400px; height: 400px;
+      background: radial-gradient(circle, rgba(28,185,122,0.1), transparent 70%);
+      bottom: -80px; left: -80px;
+    }
+
+    .container {
+      position: relative; z-index: 1;
+      width: 100%; max-width: 580px;
+      animation: rise 0.6s cubic-bezier(0.22,1,0.36,1) both;
+    }
+    @keyframes rise {
+      from { opacity: 0; transform: translateY(28px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    .badge {
+      display: inline-flex; align-items: center; gap: 6px;
+      background: var(--accent-light); color: var(--accent);
+      font-family: 'Syne', sans-serif; font-size: 11px; font-weight: 600;
+      letter-spacing: 0.1em; text-transform: uppercase;
+      padding: 6px 14px; border-radius: 100px; margin-bottom: 20px;
+    }
+    .badge-dot {
+      width: 6px; height: 6px; background: var(--accent);
+      border-radius: 50%; animation: pulse 2s ease-in-out infinite;
+    }
+    @keyframes pulse {
+      0%,100% { opacity:1; transform:scale(1); }
+      50% { opacity:0.5; transform:scale(0.75); }
+    }
+
+    h1 {
+      font-family: 'Syne', sans-serif;
+      font-size: clamp(36px, 6vw, 52px);
+      font-weight: 800; line-height: 1.05;
+      letter-spacing: -0.03em; color: var(--ink); margin-bottom: 12px;
+    }
+    h1 .highlight {
+      background: linear-gradient(135deg, var(--accent) 0%, #a78bfa 100%);
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
+    }
+
+    .subtitle {
+      font-size: 15px; color: var(--sub); line-height: 1.65;
+      margin-bottom: 36px; font-weight: 300;
+    }
+
+    .card {
+      background: var(--white); border-radius: 20px;
+      border: 1px solid var(--border); box-shadow: var(--shadow-lg);
+      padding: 32px; margin-bottom: 16px;
+    }
+
+    .drop-zone {
+      border: 2px dashed var(--border); border-radius: 14px;
+      padding: 44px 24px; text-align: center; cursor: pointer;
+      position: relative; transition: border-color 0.2s, background 0.2s, transform 0.15s;
+    }
+    .drop-zone:hover { border-color: var(--accent); background: var(--accent-light); transform: scale(1.005); }
+    .drop-zone.drag-over { border-color: var(--accent); background: var(--accent-light); }
+    .drop-zone input[type="file"] {
+      position: absolute; inset: 0; opacity: 0; cursor: pointer; width: 100%; height: 100%;
+    }
+
+    .drop-icon-wrap {
+      width: 56px; height: 56px; background: var(--accent-light); border-radius: 14px;
+      display: flex; align-items: center; justify-content: center; margin: 0 auto 16px;
+    }
+    .drop-icon-wrap svg { width: 24px; height: 24px; stroke: var(--accent); fill: none; stroke-width: 1.8; }
+
+    .drop-title {
+      font-family: 'Syne', sans-serif; font-weight: 600; font-size: 15px;
+      color: var(--ink); margin-bottom: 6px;
+    }
+    .drop-sub { font-size: 13px; color: var(--sub); }
+    .drop-sub strong { color: var(--accent); font-weight: 500; }
+
+    #file-list { margin-top: 16px; display: flex; flex-direction: column; gap: 8px; }
+    .file-item {
+      display: flex; align-items: center; gap: 12px;
+      padding: 12px 14px; background: var(--bg);
+      border: 1px solid var(--border); border-radius: 10px; font-size: 13px;
+      animation: pop 0.2s cubic-bezier(0.34,1.56,0.64,1);
+    }
+    @keyframes pop {
+      from { opacity:0; transform:scale(0.94); }
+      to   { opacity:1; transform:scale(1); }
+    }
+    .file-item svg { width:16px; height:16px; stroke:var(--accent); fill:none; stroke-width:1.8; flex-shrink:0; }
+    .file-name { flex:1; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; font-weight:500; }
+    .file-size { color:var(--sub); font-size:12px; flex-shrink:0; }
+
+    .pipeline {
+      display: flex; align-items: center; gap: 6px;
+      margin-top: 24px; flex-wrap: wrap;
+    }
+    .pipe-step {
+      display: flex; align-items: center; gap: 6px;
+      background: var(--bg); border: 1px solid var(--border);
+      border-radius: 8px; padding: 8px 12px;
+      font-size: 12px; font-weight: 500; color: var(--sub);
+    }
+    .pipe-step .num {
+      width:18px; height:18px; background:var(--accent); color:#fff;
+      border-radius:50%; font-size:10px; font-family:'Syne',sans-serif; font-weight:700;
+      display:flex; align-items:center; justify-content:center;
+    }
+    .pipe-arrow { color: var(--border); font-size: 16px; }
+
+    .btn-row { display: flex; align-items: center; gap: 14px; margin-top: 28px; }
+    button[type="submit"] {
+      font-family: 'Syne', sans-serif; font-weight: 700; font-size: 14px;
+      letter-spacing: 0.02em; background: var(--accent); color: #fff;
+      border: none; border-radius: 12px; padding: 14px 32px; cursor: pointer;
+      transition: all 0.2s; box-shadow: 0 4px 16px var(--accent-glow);
+      position: relative; overflow: hidden;
+    }
+    button[type="submit"]:hover { background:#4a3cee; transform:translateY(-1px); box-shadow:0 8px 24px var(--accent-glow); }
+    button[type="submit"]:active { transform:translateY(0); }
+    button[type="submit"]:disabled { background:var(--border); color:var(--sub); cursor:not-allowed; box-shadow:none; transform:none; }
+    button[type="submit"]::after {
+      content:''; position:absolute; top:0; left:-60%;
+      width:40%; height:100%;
+      background:linear-gradient(90deg,transparent,rgba(255,255,255,0.25),transparent);
+      transition:left 0.5s;
+    }
+    button[type="submit"]:hover::after { left:120%; }
+
+    .btn-hint { font-size: 12px; color: var(--sub); line-height: 1.5; }
+
+    #progress-wrap { display:none; margin-top:20px; }
+    .prog-track { height:4px; background:var(--bg); border-radius:100px; overflow:hidden; }
+    .prog-fill {
+      height:100%; width:0%;
+      background:linear-gradient(90deg,var(--accent),#a78bfa);
+      border-radius:100px; transition:width 0.4s ease;
+    }
+    .prog-text { margin-top:10px; font-size:12px; color:var(--sub); }
+    .prog-text span { color:var(--accent); font-weight:500; }
+
+    #status {
+      margin-top:16px; padding:14px 16px; border-radius:12px;
+      font-size:13px; font-weight:500; display:none; align-items:center; gap:10px;
+    }
+    #status.success { background:rgba(28,185,122,0.1); border:1px solid rgba(28,185,122,0.25); color:#0e9e64; }
+    #status.error   { background:rgba(240,79,68,0.08); border:1px solid rgba(240,79,68,0.2); color:var(--red); }
+    #status svg { width:16px; height:16px; flex-shrink:0; }
+
+    .info-row { display:grid; grid-template-columns:1fr 1fr 1fr; gap:12px; }
+    .info-tile {
+      background:var(--white); border:1px solid var(--border);
+      border-radius:14px; padding:18px 16px; text-align:center;
+    }
+    .info-tile .val {
+      font-family:'Syne',sans-serif; font-size:22px; font-weight:800;
+      color:var(--accent); line-height:1; margin-bottom:4px;
+    }
+    .info-tile .lbl { font-size:11px; color:var(--sub); }
+
+    footer { text-align:center; margin-top:20px; font-size:12px; color:var(--sub); }
+  </style>
+</head>
+<body>
+<div class="container">
+
+  <div class="badge"><span class="badge-dot"></span>Text Processing Pipeline</div>
+  <h1>Clean your<br><span class="highlight">corpus files.</span></h1>
+  <p class="subtitle">Upload one or more <code>.txt</code> files and let the two-stage pipeline handle the rest. Download cleaned files instantly — single file or batch ZIP.</p>
+
+  <div class="card">
+    <form id="upload-form" action="/upload" method="POST" enctype="multipart/form-data">
+
+      <div class="drop-zone" id="drop-zone">
+        <input type="file" name="files" id="file-input" multiple accept=".txt"/>
+        <div class="drop-icon-wrap">
+          <svg viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+        </div>
+        <p class="drop-title">Drop files here or <span style="color:var(--accent)">browse</span></p>
+        <p class="drop-sub">Accepts <strong>.txt</strong> — multiple files supported</p>
+      </div>
+
+      <div id="file-list"></div>
+
+      <div class="pipeline">
+        <div class="pipe-step"><span class="num">1</span>Corpus Clean</div>
+        <span class="pipe-arrow">›</span>
+        <div class="pipe-step"><span class="num">2</span>DBP Process</div>
+        <span class="pipe-arrow">›</span>
+        <div class="pipe-step"><span class="num">3</span>Export</div>
+      </div>
+
+      <div class="btn-row">
+        <button type="submit" id="submit-btn" disabled>Process Files →</button>
+        <span class="btn-hint">UTF-8 output<br>Errors gracefully ignored</span>
+      </div>
+
+      <div id="progress-wrap">
+        <div class="prog-track"><div class="prog-fill" id="prog-fill"></div></div>
+        <p class="prog-text">Cleaning in progress — <span>please wait...</span></p>
+      </div>
+
+      <div id="status"></div>
+    </form>
+  </div>
+
+  <div class="info-row">
+    <div class="info-tile"><div class="val">2×</div><div class="lbl">Cleaning Passes</div></div>
+    <div class="info-tile"><div class="val">∞</div><div class="lbl">Files at Once</div></div>
+    <div class="info-tile"><div class="val">ZIP</div><div class="lbl">Batch Export</div></div>
+  </div>
+
+  <footer>Korpus Cleaner · Built with Flask &amp; Python</footer>
+
+</div>
+<script>
+  const dropZone  = document.getElementById('drop-zone');
+  const fileInput = document.getElementById('file-input');
+  const fileList  = document.getElementById('file-list');
+  const submitBtn = document.getElementById('submit-btn');
+  const form      = document.getElementById('upload-form');
+  const progWrap  = document.getElementById('progress-wrap');
+  const progFill  = document.getElementById('prog-fill');
+  const status    = document.getElementById('status');
+
+  function fmt(b) {
+    if (b < 1024) return b + ' B';
+    if (b < 1048576) return (b/1024).toFixed(1) + ' KB';
+    return (b/1048576).toFixed(1) + ' MB';
+  }
+
+  function renderFiles(files) {
+    fileList.innerHTML = '';
+    if (!files.length) { submitBtn.disabled = true; return; }
+    submitBtn.disabled = false;
+    [...files].forEach(f => {
+      const d = document.createElement('div');
+      d.className = 'file-item';
+      d.innerHTML = `<svg viewBox="0 0 24 24"><path d="M13 2H6a2 2 0 0 0-2 2v16c0 1.1.9 2 2 2h12a2 2 0 0 0 2-2V9z"/><polyline points="13 2 13 9 20 9"/></svg>
+        <span class="file-name">${f.name}</span><span class="file-size">${fmt(f.size)}</span>`;
+      fileList.appendChild(d);
+    });
+  }
+
+  fileInput.addEventListener('change', () => renderFiles(fileInput.files));
+  dropZone.addEventListener('dragover', e => { e.preventDefault(); dropZone.classList.add('drag-over'); });
+  dropZone.addEventListener('dragleave', () => dropZone.classList.remove('drag-over'));
+  dropZone.addEventListener('drop', e => {
+    e.preventDefault(); dropZone.classList.remove('drag-over');
+    fileInput.files = e.dataTransfer.files; renderFiles(fileInput.files);
+  });
+
+  form.addEventListener('submit', async e => {
+    e.preventDefault();
+    status.style.display = 'none';
+    progWrap.style.display = 'block';
+    submitBtn.disabled = true;
+
+    let w = 0;
+    const tick = setInterval(() => { w = Math.min(w + Math.random()*9, 85); progFill.style.width = w + '%'; }, 280);
+
+    try {
+      const resp = await fetch('/upload', { method: 'POST', body: new FormData(form) });
+      clearInterval(tick); progFill.style.width = '100%';
+      if (!resp.ok) throw new Error('Server error ' + resp.status);
+
+      const blob = await resp.blob();
+      const cd = resp.headers.get('Content-Disposition') || '';
+      const m = cd.match(/filename="?([^"]+)"?/);
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = m ? m[1] : 'output.txt'; a.click();
+
+      status.className = 'success'; status.style.display = 'flex';
+      status.innerHTML = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg> All done! Your file has been downloaded.`;
+    } catch(err) {
+      clearInterval(tick); progFill.style.width = '0%';
+      status.className = 'error'; status.style.display = 'flex';
+      status.innerHTML = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg> ${err.message}`;
+    } finally {
+      submitBtn.disabled = false;
+      setTimeout(() => { progWrap.style.display = 'none'; progFill.style.width = '0%'; }, 1400);
+    }
+  });
+</script>
+</body>
+</html>

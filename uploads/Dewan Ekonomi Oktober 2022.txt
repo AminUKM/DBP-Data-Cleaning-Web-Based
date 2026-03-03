@@ -1,0 +1,1244 @@
+﻿<META>
+KOD BAHAN		:
+JUDUL			: Dewan Ekonomi Oktober 2022
+PENGARANG		: Ritah Yahaya
+TAHUN TERBIT	: 2022
+STATUS		:
+PENERBIT		: 42
+KORPUS		: C
+SUBKORPUS		: DE
+SUBSUBKORPUS	: 
+BIDANG		: 225
+NAMA FAIL		: Dewan Ekonomi Oktober 2022.txt
+<DATA>
+<P>
+Pengaruh dan Kuasa
+<P>
+Salam hormat pembaca budiman! Kita bertemu lagi dalam Dewan Ekonomi (DE) Oktober 2022. Pada era yang penuh dengan persaingan ini, bukan hanya emas dan minyak menjadi komoditi utama dunia, tetapi data. Malah, terdapat ramalan bahawa data akan menjadi lebih bernilai berbanding dengan emas dan minyak. Dalam hal ini, sama ada sedar ataupun tidak, kini kita hidup dalam dunia yang dikelilingi teknologi dan perisian yang akan “menyodok” semua data yang berkaitan dengan kewujudan kita tanpa sebarang keraguan.
+<P>
+Kita sebenarnya sedikit demi sedikit mula melangkah ke era Revolusi Perindustrian Kelima (IR 5.0) yang dikaitkan dengan kebergantungan pada 11 teknologi pemboleh (enabling technology) dalam Revolusi Perindustrian Keempat (IR 4.0). Antara 11 teknologi pemboleh tersebut, termasuklah analitik data raya, kecerdasan buatan, realiti terimbuh, pembuatan bahan tambahan, keselamatan siber, sistem bersepadu, Internet benda, simulasi, bahan termaju robot autonomi, dan pengkomputeran awan.
+<P>
+Melangkah ke era IR 5.0 ini, mana-mana individu atau organisasi yang berupaya mengumpulkan, menyimpan serta memanfaatkan maklumat dan data dengan cekap, sama ada untuk faedah peribadi ataupun awam, akan berada jauh di depan. Manakala, mana-mana negara yang berupaya menjanakan data raya, akan menjadi kuat dan hebat dari aspek pengaruh, kuasa dan ekonomi.
+<P>
+Data raya berupaya menganalisis kecenderungan manusia dan menentukan tingkah laku manusia. Keupayaan data raya “menyodok” data berkaitan dengan manusia, akan menciptakan persaingan yang hebat antara negara yang bercita-cita untuk mendominasi dunia dalam pelbagai ranah, khususnya ekonomi. Maka, dalam usaha mengukuhkan hegemoni ekonomi ini, tidak mustahil peperangan bentuk baharu pada alaf ini akan meletus.
+<P>
+DE Oktober 2022 memfokuskan pengaruh dan prospek data raya kepada industri. Data raya merujuk data yang terlalu besar, terlalu cepat dan terlalu sukar untuk diproses melalui sumber konvensional atau sumber tersedia. Oleh hal yang demikian, sistem pengurusan data konvensional dan aplikasi pemprosesan data tidak lagi dapat menangani dengan cekap jumlah data yang semakin meningkat yang dicipta oleh tamadun manusia.
+<P>
+Perniagaan moden bergantung pada strategi berasaskan data yang berpusatkan pelanggan, iaitu mengambil kira perkara yang diingini dan diperlukan oleh pelanggan. Hal ini secara tidak langsung dapat meningkatkan kualiti produk serta perkhidmatan dan mengurangkan kos. Berdasarkan kajian, data raya yang dimanfaatkan dalam sektor peruncitan dapat meramalkan tingkah laku pengguna. Dalam sektor pengiklanan pula, pengurusan data raya membantu mencari pelanggan yang ideal. Bagi memahami isu fokus ini, ikuti kupasan Dr. Khairul Nizam Zainal Badri dalam rencana beliau, (dari halaman 4 hingga halaman 8).
+<P>
+Tokoh usahawan yang menghiasi kulit DE Oktober 2022 ini ialah Awaeang Anak Kwasin. Pengarah Joeyees Trading Sdn Bhd, iaitu sebuah syarikat 100% bumiputera yang mengeluarkan, mengeksport dan membekalkan lada Sarawak ini mencipta kejayaan melalui jenama Nang Ori yang terkenal. Ahli Lembaga Pengarah Lembaga Lada Malaysia yang berketurunan Dayak Bidayuh ini seorang yang berjiwa kental dalam mengharungi liku kehidupan sebagai seorang anak petani dari Kampung Bratan, Padawan, Sarawak. Ikuti
+kisah aspirasi dan pencapaian luar biasa Awaeang Anak Kwasin dalam DE Oktober ini.
+<P>
+Selamat membaca!
+<P>
+Salam Maulidur Rasul (9 Oktober 2022).
+Selamat menyambut Hari Deepavali
+(24 Oktober 2022) kepada mereka yang menyambutnya.
+$$3
+<P>
+Data Raya Pengaruh dan Prospek kepada Industri
+<P>
+Kini, data diumpamakan emas atau minyak yang merupakan komoditi utama dunia. Hal ini demikian kerana data yang dilombong akan meneroka kekayaan yang tidak pernah difikirkan sebelum ini. Sebagai contohnya, pemilikan aset tidak ketara (nyata) dalam bentuk harta intelek. Oleh hal yang demikian, mana-mana individu, organisasi, syarikat, atau negara yang dipacu dengan data akan berada jauh di depan, sama ada dari sudut kuasa, pendidikan, kewangan mahupun ekonomi.
+$$4 
+<P>
+Data sebagaimana yang dihuraikan oleh Laeli Nur Azizah dalam artikelnya, “Pengertian Data: Fungsi, Manfaat, Jenis, dan Contohnya” yang dikemas kini dalam Gramedia Blog pada 1 April 2022 ialah pertama, serangkaian fakta atau angka yang boleh digunakan sebagai bahan untuk menyusun maklumat.
+<P>
+Kedua, gambar, jadual, simbol atau huruf yang mengekspresikan pemikiran, kondisi, objek dan situasi yang boleh diolah menjadi maklumat untuk menjelaskan hal yang berkaitan.
+<P>
+Ketiga, pengamatan dalam bentuk ciri khas. Keempat, fakta mentah mengenai objek yang boleh mengurangkan aras ketidakpastian tentang keadaan dan peristiwa.
+<P>
+Adapun data mempunyai manfaat tertentu. Pertama, sebagai acuan kepada sesuatu kegiatan. Data menjadi tolok ukur kepada sesuatu aktiviti atau kegiatan yang hendak dilaksanakan. Kedua, data sebagai dasar perencanaan. Data boleh digunakan sebagai parameter atau pemboleh ubah bagi mengandaikan keadaan hingga beroleh hasil yang tepat dan optimum. Ketiga, sebagai dasar untuk membuat keputusan yang sejumlah data membantu memudahkan penentuan keputusan yang boleh dipertanggungjawabkan. Keempat, sebagai bahan untuk membuat penilaian. Dengan wujudnya data, rangka untuk meningkatkan kualiti sesuatu produk atau perkhidmatan dapat dibangunkan.
+<P>
+Dalam perkembangan mutakhir dunia, data dalam kapasiti yang besar yang disebut sebagai data raya atau big data menjadi sumber utama kepada mana-mana individu, organisasi, dan negara bagi meraih pengaruh atau kuasa dalam masyarakat.
+<P>
+Dalam konteks ekonomi, data raya menjadi faktor utama kepada penentu hala tuju sesebuah industri atau kegiatan perdagangan.
+<P>
+Data raya amat mudah dihasilkan menerusi penggunaan media sosial sebagai aplikasi dan telefon mudah alih sebagai medium komunikasi. Dari segi istilah, data raya merujuk set maklumat yang besar dan pelbagai, yang berkembang pada kadar yang sentiasa meningkat.
+<P>
+Data raya merangkumi jumlah maklumat (volume of information), halaju (velocity) atau kelajuan data raya dicipta dan dikumpulkan, dan keanekaan (variety) atau skop
+titik data yang diliputi. Ketiga-tiga komponen yang membentuk data raya ini sering disebut sebagai “3V”.
+<P>
+Berdasarkan tulisan Troy Segal yang bertajuk “Big Data” sebagaimana yang dikemas kini dalam Investopedia pada 28 Mac 2022, data raya boleh dikumpulkan mengikut dua kategori, iaitu berstruktur dan tidak berstruktur. Data berstruktur terdiri daripada data yang diuruskan oleh organisasi dalam pangkalan data dan hamparan, selalunya berbentuk angka.
+<P>
+Data tidak berstruktur pula ialah data yang tidak tersusun dan tidak termasuk dalam model atau format yang ditetapkan. Contoh data ini ialah data yang dikumpulkan daripada sumber media sosial yang membantu institusi atau organisasi mengumpulkan maklumat tentang keperluan pelanggan.
+<P>
+Berbanding dengan data berstruktur, data tidak berstruktur lebih banyak terlibat dan dikumpulkan bagi menghasilkan data raya. Perolehan data ini antaranya adalah menerusi ulasan yang dikongsi secara terbuka di rangkaian sosial dan tapak web, dikumpulkan secara sukarela daripada aplikasi peribadi, melalui soal selidik, daftar pembelian produk dan daftar masuk secara elektronik. Kehadiran penderia dan input dalam peranti pintar membolehkan data dikumpulkan merentasi spektrum yang luas dalam pelbagai keadaan dan situasi.
+<P>
+Data raya kemudiannya disimpan dalam pangkalan data dan dianalisis menggunakan perisian yang direka khusus untuk mengendalikan set data yang besar dan kompleks. Kini, terdapat banyak syarikat perisian sebagai perkhidmatan atau disebut sebagai Software as a Service (SaaS) yang mempunyai kepakaran dalam menguruskan jenis data kompleks. Antara SaaS, termasuklah Salesforce, Adobe Creative Cloud, FreshBooks, Paychex dan Microsoft sepertimana yang disenaraikan oleh Andy Patrizio dalam tulisannya yang
+$$5
+bertajuk “Top 75 SaaS Companies of 2022” yang disiarkan dalam Datamation pada 28 Mac 2022.
+<P>
+Bagi tujuan analisis data raya, penggunaan teknologi yang berasaskan kecerdasan buatan
+dimanfaatkan. Teknologi ini terbukti sangat efisien untuk menyelesaikan pelbagai masalah kompleks dunia sebenar yang melibatkan operasi data berskala besar sejak beberapa dekad lalu.
+<P>
+Dalam teknologi terkini, penggunaan kecerdasan pengiraan hibrid yang berasaskan sinergi komponen pintar pengiraan hibrid, seperti neural-fuzi (neuro-fuzzy), rough-neuro, rough-fuzzy, fuzzy-rough, fuzzy-evolution, neuro-evolution neuro-fuzzy-evolution, kaedah penyatuan irama, sistem pakar, pembelajaran mendalam, dan heuristik dimanfaatkan bagi mendapatkan maklumat yang tepat tentang sesuatu bidang atau skop yang diteliti.
+<P>
+Setiap komponen ini mempunyai metodologi yang dilengkapi penaakulan dan kaedah pencarian yang menyeluruh bagi membolehkan pengetahuan domain dibina hingga akhirnya dapat menyelesaikan masalah yang kompleks.
+<P>
+Penggunaan kecerdasan pengiraan hibrid ini dianggap sangat munasabah keperluannya pada masa ini sebagaimana menurut kenyataan Siddhartha Bhattacharyya dan rakan-rakan dalam karya ilmiah mereka yang berjudul “Hybrid Computational Intelligence Challenges and Applications: Hybrid Computational Intelligence for Pattern Analysis and Understanding” dalam ruangan Prakata yang diterbitkan oleh Academic Press, Massachussetts pada tahun 2020.
+<P>
+Menurut Bhattacharyya dan rakan-rakan, penganalisisan data melibatkan komponen tingkah laku manusia seperti pendapat atau sentimen. Komponen ini dianalisis menerusi perlombongan yang dilakukan dalam media sosial yang menjadi tumpuan utama komuniti seperti Facebook, Twitter dan WhatsApp, yang sejumlah besar data raya dapat dijanakan lalu membentuk maklumat dan pengetahuan domain.
+<P>
+Global McKinsey Institute (MGI) yang merupakan cabang penyelidikan perniagaan dan
+ekonomi kepada McKinsey & Company, iaitu sebuah firma perunding pengurusan global yang tertua dan terbesar di dunia yang diasaskan pada tahun 1926 oleh Profesor James O. McKinsey di Universiti Chicago, meramalkan ledakan penggunaan data raya sejak tahun 2011.
+<P>
+MGI menjalankan kajian berkaitan dengan pengetahuan domain yang dibina berasaskan perolehan data raya. Hasilnya, menakjubkan. Menurut MGI, data raya akan menjadi asas utama dalam persaingan, menyokong gelombang baharu pertumbuhan produktiviti, inovasi dan lebihan pengguna selagi mana dasar dan pemboleh ubah yang betul dan tepat diamalkan.
+<P>
+Berdasarkan laporan bertajuk “Big Data: The Next Frontier for Innovation, Competition and Productivity” yang dikeluarkan oleh James Manyika dan rakan-rakan pada 1 Mei 2011, data raya boleh diumpamakan lombong emas yang sangat berharga. Hal ini demikian kerana nilai keuntungannya boleh dijanakan mengikut domain yang berbeza-beza. MGI menjalankan penyelidikan data raya dalam lima domain utama bagi membuktikan kebenaran kenyataan tersebut. Pertama, dalam industri penjagaan kesihatan di Amerika Syarikat (AS). Kedua, sektor awam di Eropah. Ketiga, peruncitan di AS. Keempat, data pembuatan. Kelima, data berdasarkan lokasi peribadi di seluruh dunia.
+<P>
+Berdasarkan penyelidikan, MGI mendapati peruncit yang menggunakan data raya sepenuhnya berdasarkan input pembuatan, boleh meningkatkan margin operasinya lebih daripada 60%. Data raya yang dimanfaatkan secara kreatif juga boleh memacu kecekapan dan kualiti organisasi dalam sesebuah industri. Sebagai contohnya, sektor penjagaan kesihatan di AS boleh mencipta nilai keuntungan lebih daripada USD300 bilion setiap tahun.
+<P>
+Sebanyak dua pertiga daripada nilai keuntungan adalah dalam bentuk pengurangan perbelanjaan dalam sektor tersebut, iaitu sebanyak 8%. Dalam sektor awam di Eropah, penggunaan data raya membolehkan pentadbir kerajaan meningkatkan kecekapan operasi dari segi pengurangan penipuan dan kesilapan dan peningkatan kutipan hasil cukai di samping dapat melakukan penjimatan lebih daripada €100 bilion setahun.
+<P>
+Perolehan data raya yang berasaskan lokasi peribadi pengguna jika dimanfaatkan sepenuhnya boleh menghasilkan keuntungan sebanyak USD600 bilion setahun yang dijanakan menerusi pengetahuan terhadap lebihan kepenggunaan. MGI merumuskan data raya mempunyai kepentingan terhadap tujuh perkara yang berikut:
+<P>
+1. Dengan beralihnya data kepada data raya, maka fungsi industri dan perniagaan turut berubah. Data raya menjadi faktor penentu kepada pengeluaran yang sangat penting di samping buruh dan modal.
+<P>
+2. Nilai keuntungan dapat dijanakan menerusi penggunaan data raya dalam lima kaedah, iaitu:
+<P>
+a. Menjadi kunci kepada pembangunan maklumat dan pengetahuan yang lebih telus dan boleh digunakan dalam frekuensi yang tinggi.
+<P>
+b. Lebih banyak maklumat tentang prestasi yang dapat disimpan dan dianalisis secara terperinci. Syarikat atau organisasi dapat
+$$6 
+memanfaatkannya untuk melaraskan semula tuas perniagaan mereka agar tepat pada masanya. 
+<P>
+c. Segmen pelanggan dapat dilaraskan dengan produk dan perkhidmatan pada bila-bila masa. Hal ini demikian kerana tahap kelenturan yang tinggi dengan adanya pengetahuan domain yang dapat dibina secara masa-nyata berdasarkan perolehan data raya. 
+<P>
+d. Sokongan terhadap pembuatan keputusan menjadi lebih cekap dan jitu menerusi analisis dalam skala yang besar.
+<P>
+e. Produk atau perkhidmatan baharu dapat dibangunkan dalam tempoh yang singkat. Hal ini demikian kerana setiap teknologi dan peranti dihubungkan secara bersepadu, tetapi masing-masing mempunyai autonomi.
+<P>
+3. Persaingan yang kompetitif menjurus kepada penerokaan data. Strategi untuk berinovasi hanya akan tercapai sekiranya syarikat atau organisasi dapat melihat peluang atau potensi dalam domain berdasarkan timbunan data yang dimiliki. 
+<P>
+4. Data raya menyokong gelombang baharu pertumbuhan produktiviti dan lebihan pengguna menerusi penguasaan lokasi peribadi pengguna. 
+<P>
+5. Perbandingan merentas sektor membolehkan setiap peluang dan cabaran dikaji dan dikenal pasti. Analisis sebegini dapat memudahkan syarikat atau organisasi membuat jangkaan perolehan.
+<P>
+6. Penggunaan data raya juga boleh membantu syarikat atau organisasi membuat analisis dan seterusnya membuat keputusan tentang peruntukan tenaga kerja dan modal. Oleh itu, banyak penggunaan sumber dalam unit dalaman dapat dijimatkan di samping merekonstruksi operasi syarikat atau organisasi agar lebih efektif dan berdaya saing. 
+<P>
+7. Isu seperti privasi, keselamatan dan harta intelek adalah antara perkara yang perlu diberi perhatian dalam capaian data raya kerana melibatkan banyak entiti. 
+<P>
+Berdasarkan perangkaan terkini yang dikeluarkan oleh Earthweb menerusi artikel bertajuk “Big Data Statistics 2022: Facts, Market Size and Industry Growth dan How Much Data is Created Every Day In 2022?” oleh Jason Wise dan dikemas kini pada 25 Julai 2022, data raya akan terus berkembang. Manakala, penggunaannya juga menjadi semakin meluas sejajar dengan kedalaman industri yang terus menerus meneroka dasar pasaran yang seakan-akan tanpa penghujung. 
+<P>
+Terdapat peluang pasaran melalui penggunaan data raya (rujuk Jadual Peluang Pasaran Melalui Penggunaan Data Raya). 
+$$7
+<P>
+SAUDAGAR LADA SARAWAK NANG ORI dari Kebun ke Persada Antarabangsa
+<P>
+Baru-baru ini, Dewan Ekonomi (DE) berpeluang mewawancara tokoh usahawan; pengeluar, pengeksport dan pembekal lada Sarawak, Awaeang Anak Kwasin. Beliau yang juga Ahli Lembaga Pengarah Lembaga Lada Malaysia ini berkongsi cerita, wawasan dan falsafah perniagaan beliau yang memberikan impak yang besar terhadap kebitaraan beliau sebagai “Ratu Lada” dan seorang pemain industri yang hebat.
+<P>
+DE: Bolehkah puan ceritakan tentang latar belakang puan?
+<P>
+AAK: Nama saya Awaeang Anak Kwasin dan saya lebih dikenali dengan nama Awin. Saya berasal dari Kampung Bratan, Padawan, Sarawak. Saya berketurunan Bidayuh. Saya sudah berkahwin dan mempunyai lima orang anak.
+<P>
+Saya dilahirkan dalam keluarga petani yang mengusahakan tanaman lada. Saya mendapat pendidikan di sekolah vernakular Cina, iaitu SRB Chung Hua Batu 15 (dari darjah satu hingga darjah tiga), SRB Chung Hua Batu 10 (dari darjah empat hingga darjah enam). Saya fasih berbahasa Cina.
+<P>
+Saya kemudiannya menyambung pelajaran ke Sekolah Menengah Kebangsaan Penrissen No. 1 (dari tingkatan satu hingga tingkatan tiga). Setelah itu, saya menyambung pelajaran ke tingkatan empat dan tingkatan lima di Sekolah Menengah Vokasional Luar Bandar Kuching, Matang dalam bidang pengurusan.
+<P>
+Kemudiannya, saya menyambung pelajaran ke Politeknik Kuching pada peringkat diploma dalam bidang perakaunan. Saya melanjutkan pelajaran ke Universiti Sains Malaysia (USM) pada peringkat ijazah sarjana muda dalam bidang pengurusan.
+<P>
+Saya bukan berasal daripada keluarga yang berniaga. Kami hanya terlibat dalam penanaman lada. Saya bersyukur kerana hasil lada memberikan rezeki kepada keluarga saya hingga saya mampu melanjutkan pelajaran ke menara gading.
+<P>
+Sejak kecil, saya membantu keluarga saya menjual hasil lada dan hasil hutan di Pasar Minggu Satok. Saya teruskan rutin tersebut hingga saya menamatkan pelajaran pada peringkat diploma perakaunan. Rutin tersebut secara tidak langsung mengajar saya tentang selok-belok perniagaan.
+<P>
+DE: Bolehkah puan ceritakan tentang profil perniagaan puan?
+<P>
+AAK: Saya merupakan pengasas jenama Nang Ori. Saya juga dikenali sebagai saudagar lada Sarawak dan ingin dikenali sebagai “Ratu Lada”.
+<P>
+Syarikat saya, Joeyees Trading Sdn Bhd ialah pemborong dan pengeksport lada Sarawak. Saya merupakan wanita Dayak
+$$11
+Bidayuh yang pertama yang mempunyai lesen untuk memborong dan mengeksport lada Sarawak, komoditi terkenal dan terbaik di dunia yang dikeluarkan oleh Lembaga Lada Malaysia untuk pasaran Semenanjung Malaysia dan antarabangsa.
+<P>
+Selain itu, Joeyees Trading Sdn Bhd menjadi pembekal utama atau vendor produk usahawan perniagaan kecil dan sederhana di seluruh Malaysia untuk di pasarkan di pasar raya besar AEON. Boleh dikatakan, hubungan saya dengan golongan usahawan agak akrab kerana saya membantu mereka memasarkan produk mereka di AEON.
+<P>
+Saya juga membuat beberapa inovasi produk berasaskan lada Sarawak. Antara inovasi produk lada, termasuklah kopi dan teh berasaskan lada hitam, minyak urut lada hitam, gel lada hitam, serta pelbagai produk kesihatan lada hitam.
+<P>
+Selain itu, saya membimbing kira-kira 4500 orang ejen atau lebih dikenali sebagai usahawan Nang Ori secara dalam talian untuk menjanakan pendapatan. Saya juga merupakan pakar dalam industri agromakanan berasaskan lada.
+<P>
+Saya turut terlibat sebagai penceramah dalam seminar dan kursus berkaitan dengan pembangunan produk yang dianjurkan oleh pelbagai agensi. Selain itu, saya banyak memberikan bimbingan kepada golongan usahawan untuk membangunkan produk mereka bermula dari rumah hingga dapat dipasarkan ke pasar raya.
+<P>
+Saya bersyukur kerana dilantik sebagai Ahli Lembaga Pengarah Lembaga Lada Malaysia pada 1 Ogos 2022 yang lalu. Oleh itu, saya harus membalas balik kepercayaan itu dengan memberikan khidmat terbaik untuk memajukan industri lada di Malaysia.
+<P>
+Kini, Joeyees Trading Sdn Bhd memfokuskan pemasaran dan perkilangan. Pada peringkat awal perniagaan, stok lada mencukupi. Namun, setelah Joeyees Trading Sdn Bhd menjadi pemborong, maka saya perlu mendapatkan stok dengan membeli lada daripada orang kampung untuk memenuhi permintaan pasaran yang semakin meningkat.
+<P>
+Joeyees Trading Sdn Bhd kini bukan sahaja membeli lada dari Kuching dan Padawan, malah kami membeli lada dari Serian, Lundu, Sibu, Sarikei, dan kawasan lain. Oleh itu, stok lada Joeyees Trading Sdn Bhd masih mencukupi bagi memenuhi permintaan pasaran.
+<P>
+DE: Apakah faktor yang mendorong puan terlibat dalam perniagaan ini?
+<P>
+AAK: Saya terlibat dengan penanaman lada sejak kecil. Saya merasakan bahawa saya perlu memperkenalkan produk suku kaum saya yang ditanam sejak dahulu. Saya ingin membantu masyarakat Sarawak yang menanam lada untuk meningkatkan taraf kehidupan mereka.
+<P>
+Saya terlibat dalam industri lada ini kerana lada mempunyai nilai sentimental dalam kehidupan saya. Datuk saya peraih lada. Manakala, ibu bapa saya mengusahakan kebun lada.
+<P>
+Sejak kecil, saya dan adik-beradik saya akan membantu ibu bapa kami memetik lada, merendamnya di sungai dan menjemurnya.
+<P>
+Bapa saya, Kwasin paling banyak membantu saya dalam memastikan lada sarawak yang kami tanam subur
+$$12 
+dan menghasilkan buah yang banyak.
+<P>
+Setelah ayah saya meninggal dunia, saya sangat rapat dengan ibu saya, Lo Lai Ngo yang menjadi “Big Why” saya dalam jatuh bangun saya dalam dunia perniagaan.
+<P>
+Saya mahu melihat ibu bapa saya berbangga dengan percapaian anak mereka yang
+membawa hasil lada yang ditanam oleh mereka ke peringkat global denga jenama Nang Ori.
+<P>
+Dahulu, ada masanya terasa penat dan jemu. Siapa sangka, hasil lada yang dahulu hanya menjadi punca rezeki dan sumber pendapatan keluarga, kini turut menjadi punca rezeki dan sumber pendapatan para pekebun kecil dan dipasarkan secara meluas pada peringkat antarabangsa.
+<P>
+Kata orang, “Di sebalik kejayaan seorang lelaki disebabkan oleh berdirinya seorang wanita di belakangnya”. Bagi saya pula, “Di sebalik kejayaan saya pada hari ini disebabkan oleh sokongan yang sangat padu daripada suami saya, Jerry Wong”.
+<P>
+Beliau tidak pernah menghalang saya untuk menjalankan perniagaan walaupun kadangkala saya terpaksa meninggalkan anak-anak bersama-samanya kerana saya perlu pulang
+ke Sarawak untuk menguruskan perniagaan kami.
+<P>
+Saya menetap di Selangor sejak 24 tahun yang lalu. Setiap kali pulang ke kampung, rakan-rakan saya akan membuat pesanan lada. Sejak itu, saya melihat potensi lada Sarawak.
+<P>
+Saya kemudiannya dicabar oleh rakan supaya mengeluarkan produk hiliran komoditi lada berbanding dengan kaedah jual terus kepada orang tengah.
+<P>
+Saya menyahut cabaran tersebut dengan memulakan perniagaan sekitar bulan November 2016. Saya mahu memperkenalkan lada dan produk berasaskan lada dengan satu
+jenama yang berasal dari Sarawak. Oleh itu, saya melahirkan jenama Nang Ori untuk menghasilkan produk yang bercitra Sarawak.
+<P>
+“Nang Ori” dalam bahasa Melayu Sarawak membawa maksud produk yang memang asli. “Nang” bermaksud memang, manakala “Ori” bermaksud asli (original). Slogan ini membawa maksud lada Nang Ori sememangnya produk yang betul-betul asli dan berasal dari Sarawak.
+<P>
+Saya juga menyertai kelas anjuran Kementerian Perdagangan Dalam Negeri dan Hal Ehwal Pengguna (KPDNHEP) berkenaan pelabelan dan pemasaran. Saya mahu membantu lebih banyak wanita, khususnya suri rumah dan ibu tunggal untuk menjanakan pendapatan dari rumah sahaja dengan menjual produk berasaskan lada.
+<P>
+Selain itu, saya mahu menyemai minat kepada generasi muda agar terlibat dalam industri pertanian. Hal ini demikian kerana generasi muda ketika ini tidak berminat untuk mengusahakan pertanian. Oleh itu, saya mahu memberikan perspektif baharu, khususnya dalam industri lada agar generasi muda terpanggil untuk bersama-sama memajukan industri ini dengan melakukan inovasi produk agar produk lada mempunyai nilai pasaran dan komersial yang tinggi.
+<P>
+DE: Apakah prinsip atau falsafah puan untuk berjaya dalam bidang yang diceburi?
+<P>
+AAK: Saya sangat mementingkan prinsip, “Dalam rezeki kita, terselit rezeki orang lain juga”. Saya sangat percaya bahawa rezeki yang saya kecapi pada hari ini perlu dikongsi dengan orang lain. Saya turut merasakan bahawa ketika
+$$13
+menjalankan perniagaan, saya juga memberikan manfaat kepada orang lain.
+<P>
+Saya sangat gembira apabila usahawan Nang Ori secara dalam talian berjaya dalam perniagaan mereka.
+<P>
+Saya akan membeli stok lada daripada orang kampung dengan harga pasaran
+bagi membantu mereka meningkatkan taraf ekonomi.
+<P>
+Saya gembira dan bahagia apabila saya melihat senyuman orang kampung setiap kali saya membeli lada daripada mereka.
+<P>
+DE: Apakah cabaran yang puan tempuhi sepanjang terlibat dalam dunia perniagaan?
+<P>
+AAK: Sepanjang saya terlibat dalam perniagaan ini, saya tidak terlepas daripada ujian dan cabaran.
+<P>
+Cabaran dalaman yang pertama ialah harga lada tidak stabil. Hal ini disebabkan oleh lada merupakan komoditi yang terkesan dengan kenaikan dan penurunan harga di pasaran komoditi. Hal ini menyebabkan penanam lada tidak konsisten mengusahakan tanaman lada disebabkan oleh ketidakstabilan harga. Keadaan ini menjadi cabaran kepada Joeyees Trading Sdn Bhd untuk mendapatkan bekalan lada secara konsisten.
+<P>
+Cabaran dalaman kedua ialah persaingan dengan pemain industri lain yang lebih lama terlibat dalam industri lada sebelum Joeyees Trading Sdn Bhd. Pemain industri lain itu terdiri daripada bukan bumiputera dan kaum lelaki. Secara tradisinya, tanaman lada Sarawak diusahakan oleh kaum bumiputera dan kaum wanita.
+<P>
+Cabaran dalaman ketiga adalah dari segi pengurusan sumber manusia. Masalah pekerja syarikat yang sering bertukar di samping keperluan menyediakan latihan untuk meningkatkan tahap kecekapan pekerja.
+<P>
+Cabaran luaran pula melibatkan persaingan yang kuat daripada negara pengeluar lada seperti Vietnam dan India.
+<P>
+Kedua-dua buah negara ini sentiasa menawarkan lada dengan harga yang lebih rendah berbanding dengan lada Sarawak.
+<P>
+Cabaran luaran kedua ialah pandemik COVID-19 yang merencatkan perniagaan. Akibatnya, operasi perniagaan dan kilang terpaksa ditutup. Namun begitu, saya bersyukur kerana Joeyees Trading Sdn Bhd dapat bertahan hingga hari ini kerana pihak kami mengambil keputusan untuk mengubah modul perniagaan.
+<P>
+Cabaran luaran ketiga ialah peningkatan inflasi ketika ini. Hal ini menyebabkan masyarakat kini lebih berhati-hati berbelanja. Perbelanjaan kos operasi syarikat naik disebabkan oleh inflasi. Walau bagaimanapun, Joeyees Trading Sdn Bhd tidak boleh sewenang-wenangnya
+menaikkan harga produk. Keadaan ini merupakan cabaran terbesar saya untuk mendapatkan angka jualan yang memberangsangkan pada tahun ini.
+<P>
+DE: Apakah strategi yang digunakan oleh puan untuk memajukan perniagaan?
+<P>
+AAK: Saya memperkuat jenama Nang Ori yang menyediakan produk lada Sarawak dan produk hiliran berasaskan lada yang bermutu tinggi. Joeyees Trading Sdn Bhd memfokuskan pengeluaran produk bermutu tinggi dan premium. Joeyees Trading Sdn Bhd memastikan bahawa pengeluaran produk memenuhi syarat dan standard yang ditetapkan oleh pihak berwajib.
+<P>
+Joeyees Trading Sdn Bhd mempunyai dua buah kilang yang terletak di Kuching dan Melaka, dan dua buah kedai yang terletak di Kuching dan Miri. Saya juga memastikan proses pembuatan dan pemprosesan produk mematuhi syarat dan prosedur halal dan baik. Joeyees Trading Sdn Bhd berjaya mendapat sijil HALAL, MESTI dan GMP.
+<P>
+Joeyees Trading Sdn Bhd juga dalam proses mendapatkan pensijilan Hazard Analysis and Critical Control Points (HACCP) bagi membolehkan produk Joeyees
+$$14
+Trading Sdn Bhd dieksport ke pasaran luar negara.
+<P>
+Saya juga menyedari bahawa pasaran perniagaan secara dalam talian kini semakin digemari dan mendapat sambutan hangat daripada masyarakat. Oleh itu, Joeyees Trading Sdn Bhd mengubah model perniagaan dengan menjalankan perniagaan secara dalam talian selain memfokuskan penjualan produk ke pasaran konvensional.
+<P>
+Produk saya boleh didapati di pasar raya AEON, Giant, Lotus, MYDIN, TF Value Mart, Lulu, Sunshine, Redtick, LePaPa, dan Boulevard Hypermarket, Kuching. Selain itu, produk saya boleh didapati secara dalam talian melalui media sosial seperti Facebook, Instagram serta TikTok dan platform e-dagang terkenal seperti Shopee, Lazada dan Halal Food Master.
+<P>
+Joeyees Trading Sdn Bhd menghasilkan dua kategori produk iaitu, makanan dan bukan makanan. Produk makanan keluaran Joeyees Trading Sdn Bhd terdiri daripada lada Sarawak dan minuman kopi berasaskan lada. Lada Sarawak keluaran Joeyees Trading
+Sdn Bhd tidak dicampur dengan bahan lain. Hal ini untuk mengekalkan keaslian rasanya dan kualitinya.
+<P>
+Produk bukan makanan keluaran Joeyees Trading Sdn Bhd pula ialah gel lada hitam, minyak urut lada hitam, krim kulit berasaskan lada, dan lain-lain. Produk gel lada hitam dan minyak urut lada hitam merupakan produk yang paling mendapat sambutan daripada masyarakat. Lada mempunyai khasiat tersendiri, iaitu boleh membantu melegakan sakit sendi dan mengeluarkan angin.
+<P>
+Produk gel lada hitam keluaran Joeyees Trading Sdn Bhd membantu mengurangkan kesakitan sendi otot. Hampir semua produk Joeyees Trading Sdn Bhd dihasilkan sendiri. Joeyees Trading Sdn Bhd menjalankan penyelidikan dan pembangunan produk.
+<P>
+Produk kesihatan krim kulit berasaskan lada merupakan hasil kerjasama Joeyees Trading Sdn Bhd dengan SIRIM. Produk ini dilancarkan di Kanada pada tahun ini.
+<P>
+Joeyees Trading Sdn Bhd juga berjaya menghasilkan minuman kopi berasaskan lada hitam yang pertama di dunia. Kami menambahkan beberapa vitamin dalam minuman kopi itu untuk memberikan khasiat dan manfaaat kepada peminumnya.
+<P>
+Produk kopi Joeyees Trading Sdn Bhd dilancarkan di Dubai. Joeyees Trading Sdn Bhd kini sedang menunggu jawapan daripada USM untuk memasarkan produk ke luar negara.
+<P>
+Joeyees Trading Sdn Bhd mendapat banyak bantuan daripada beberapa buah agensi kerajaan seperti Majlis Amanah Rakyat (MARA) untuk memasarkan dan memajukan produk. Produk Joeyees Trading Sdn Bhd berjaya mendapat liputan daripada TV Sarawak dan Astro Awani. Hasilnya, produk Joeyees Trading Sdn Bhd dikenali oleh masyarakat.
+<P>
+DE: Apakah perancangan jangka panjang puan dalam perniagaan ini?
+<P>
+AAK: Kini, Joeyees Trading Sdn Bhd sedang menyiapkan kertas kerja untuk membuka sebuah kios di Lapangan Terbang Antarabangasa Kuching pada tahun ini. Joeyees Trading Sdn Bhd juga sedang berusaha untuk meneroka pasaran luar negara pada tahun ini. Antara pasaran luar negara yang mempunyai potensi untuk diterokai ialah China, Jepun dan negara Eropah.
+<P>
+Saya mengimpikan Joeyees Trading Sdn Bhd dapat disenaraikan dalam Bursa Saham Malaysia pada tahun 2027 nanti, Joeyees Trading Sdn Bhd merancang untuk mengeluarkan produk baharu berkaitan dengan kesihatan. Produk tersebut ialah sup herba, khusus untuk kaum ibu selepas bersalin dan dalam tempoh berpantang. Selain itu, Joeyees Trading
+Sdn Bhd mengeluarkan sup untuk makanan seisi keluarga.
+<P>
+Kini, Joeyees Trading Sdn Bhd sedang mengintai peluang untuk melebarkan sayap perniagaan dengan meneroka potensi pasaran koko. Saya sedang menyiapkan diri dengan ilmu berkaitan dengan koko dengan menyertai pelbagai kursus anjuran agensi kerajaan. Oleh itu, produk yang akan datang ini akan dikeluarkan di bawah jenama baharu kami, iaitu WILLWIN.
+<P>
+Jenama WILLWIN akan memfokuskan produk lain selain lada Sarawak seperti koko, beras wangi bukit, gula apong, dan sebagainya. Joeyees Trading Sdn Bhd sedang meluaskan pasaran produk Borneo agar masyarakat dapat mengenalinya dengan lebih dekat.
+<P>
+DE: Apakah nasihat, motivasi atau harapan puan kepada mereka yang mencari arah dan peluang untuk meningkatkan taraf ekonomi?
+<P>
+AAK: Kita perlu berusaha dengan bersungguh-sungguh untuk mengubah nasib kita. Kita perlu mempunyai tekad yang kuat untuk mengubah nasib keluarga kita. Tanpa usaha yang bersungguh-sungguh dan ilmu yang mencukupi, kita mungkin akan berada di takuk yang sama.
+$$15
+<P>
+JOEYEES TRADING SDN BHD SAUDAGAR LADA SARAWAK “NANG ORI”
+<P>
+Joeyees Group merupakan sebuah syarikat 100% milik bumiputera wanita yang mengeluarkan, memborong dan membekal lada hitam Sarawak sejak tahun 2016.
+<P>
+Syarikat ini dimiliki oleh Awaeang Anak Kwasin (Awin), seorang usahawan wanita Bidayuh dari Kampung Bratan, Padawan, Sarawak.
+<P>
+Awaeang Anak Kwasin merupakan wanita Dayak Bidayuh yang pertama yang mempunyai lesen untuk memborong dan mengeksport lada hitam Sarawak, komoditi terkenal dan terbaik di dunia yang dikeluarkan oleh Lembaga Lada Malaysia untuk pasaran Semenanjung Malaysia dan antarabangsa.
+<P>
+Pejabat pengurusan Joeyees Group yang terletak di Puchong mempunyai kilang di Melaka
+dan pusat pengumpulan dan pemprosesan di Kota Samarahan, Sarawak.
+<P>
+Joeyees Trading diperbadankan di bawah Akta Syarikat 1956 pada 16 November 2016
+di Perdaftaran Perniagaan Kuching, Sarawak.
+<P>
+Joeyees Trading Sdn Bhd ditubuhkan untuk mengeluarkan produk dan mengeksport lada
+Sarawak yang merupakan lada terbaik dunia secara pukal atau pembungkusan dengan
+jenama Nang Ori.
+<P>
+Hasil lada diperoleh sama ada dari ladang persendirian ataupun daripada kerjasama dengan para pekebun di kawasan pedalaman.
+$$16
+<P>
+“Nang Ori” dalam bahasa Melayu Sarawak bermaksud produk yang memang asli. “Nang” bermaksud memang. “Ori” pula bermaksud asli (original). Slogan ini membawa maksud Lada Hitam Nang Ori sememangnya produk yang betul-betul asli dan 100% berasal dari Sarawak.
+<P>
+Joeyees Trading Sdn Bhd juga menyediakan perkhidmatan jual beli kepada para pelanggan. Oleh itu, syarikat ini mempunyai komitmen yang tinggi untuk memajukan produk ke tahap yang berkualiti dan berdaya saing.
+<P>
+Joeyees Trading Sdn Bhd mempunyai sebanyak 4791 orang ejen dropship.
+<P>
+Joeyees Trading Sdn Bhd menjadi pembekal utama atau vendor produk usahawan industri kecil dan sederhana di seluruh Malaysia untuk di pasarkan di pasar raya AEON sejak tahun 2018.
+<P>
+Produk Nang Ori boleh didapati di pasar raya MYDIN, AEON, Giant, Lotus, TF Value Mart, Sunshine, LePaPa Hypermart, dan Boulevard Hypermarket, Kuching.
+<P>
+Produk Nang Ori juga dipasarkan melalui platform e-dagang terkenal seperti Shopee, Lazada dan Halal Food Master.
+<P>
+Joeyees Trading Sdn Bhd melancarkan produk Black Pepper White Coffee bersempena dengan Expo Gulf Food Dubai 2020.
+<P>
+Black Pepper White Coffee merupakan produk minuman kopi putih campuran lada hitam yang pertama di Malaysia dan dunia.
+<P>
+Joeyees Trading Sdn Bhd juga mengeluarkan pelbagai produk, antaranya termasuklah Black Pepper Milk Tea with Dates dan Black Pepper Coffee with Tongkat Ali dan Black Pepper Cafe Latte with Honey, minyak urut lada hitam Sarawak, gel lada hitam Sarawak, dan produk kesihatan dan masakan berasaskan lada Sarawak.
+<P>
+VISI
+<P>
+Menjadi jenama produk asli pilihan nombor satu di persada dunia yang membawa keceriaan pada tahun 2027.
+<P>
+MISI
+<P>
+Melebarkan sayap di Malaysia dan pada peringkat antarabangsa dengan memfokuskan pembekalan dan perkhidmatan mengikut peredaran masa ke arah ekonomi baharu.
+<P>
+MATLAMAT
+<P>
+Nang Ori akan sentiasa mematuhi dasar kualiti yang teguh untuk mengekalkan produk lada serta perkhidmatan yang bermutu tinggi mengikut kepuasan pelanggan dan menghasilkan produk yang tepat pada masanya.
+<P>
+NILAI TERAS
+<P>
+• Komitmen
+• Berdaya saing
+• Kecemerlangan
+$$17
+<P>
+SUMBANGAN
+<P>
+• Memberikan pendidikan SKM (bidang pengurusan pejabat) selama setahun secara percuma kepada 12 orang anak orang asli di Puchong.
+<P>
+• Menjadi vendor yang produk PKS di pasar raya AEON seluruh Malaysia.
+<P>
+• Membantu sebanyak 4200 orang usahawan Nang Ori dan berjaya membangunkan 50 orang usahawan secara dalam talian berdaftar secara sah dengan SSM.
+<P>
+• Menjadi perunding di bawah MARA bagi pembangunan produk dalam membantu usahawan IKS bagi membimbing mereka untuk memasuki pasar raya besar di Malaysia seperti AEON, LULU dan Mydin.
+<P>
+• Pemborong Lada Sarawak terus daripada pekebun-pekebun kecil Lada Sarawak di Kasawan Kuching, Bau, Lundu, Serian, Sri Aman dan Sibu.
+<P>
+• Panel dan jururunding untuk beberapa program Jabatan Pendidikan Politeknik dan Kolej Komuniti Kementerian Pendidikan Malaysia.
+<P>
+• Misi bantuan Geladangan 2019 di Kuala Lumpur.
+<P>
+• Bantuan peralatan dan gotong-royong di Masjid Miri 13 September 2020.
+<P>
+• Gotong-royong mengecat Gereja St Joseph, Miri 2020.
+<P>
+Kempen CSR Derma Darah anjuran Nang Ori bersama-sama Hospital Sarawak pada 13 September 2022 berjaya mengumpulkan 61 buah beg darah.
+<P>
+• Kempen CSR Derma Darah anjuran Nang Ori bersama-sama Hospital Sarawak pada 30 Januari 2021 berjaya mengumpulkan 73 buah beg darah.
+<P>
+• Kempen CSR Derma Darah anjuran Nang Ori bersama-sama Hospital Sarawak pada 24 April 2021 berjaya mengumpulkan 53 buah beg darah.
+<P>
+• Kempen CSR Derma Darah anjuran Nang Ori bersama-sama Hospital Sarawak pada 31 Julai 2021 berjaya mengumpulkan 82 buah beg darah.
+<P>
+• Kempen CSR Derma Darah anjuran Nang Ori bersama-sama Hospital Sarawak pada 30 Oct 2021 berjaya mengumpulkan 54 buah beg darah.
+<P>
+• Kempen CSR Bantuan Makanan 70 orang penerima Bakul Makanan Nang Ori
+pada 16 Oktober 2021.
+<P>
+• Kempen CSR Derma Darah anjuran Nang Ori bersama-sama Hospital Sarawak pada 30 Januari 2022 berjaya mengumpulkan 61 buah beg darah.
+<P>
+• Kempen CSR Derma Darah anjuran Nang Ori bersama-sama Hospital Sarawak pada 8 Mei 2022 berjaya mengumpulkan 73 buah beg darah.
+<P>
+• Program Derma Kilat Duit atau Keperluan Asas untuk Mangsa Kebakaran Rumah Panjang Uma Sambop, Belaga pada 13 Julai 2022.
+<P>
+• Kempen CSR Derma Darah anjuran Nang Ori bersama-sama Hospital Sarawak pada 30 Julai 2022 berjaya mengumpulkan 56 buah beg darah.
+$$19
+<P>
+Transformasi Digital Trend dan Cabaran Kini
+<P>
+Trend suasana persekitaran sosioekonomi, politik dan teknologi pada hari ini diselubungi perubahan yang begitu pantas, tidak menentu, kompleks, dan kabur (Volatile, Uncertain, Complex, Ambiguity (V.U.C.A.)). Perkembangan Revolusi Industri 4.0 menjadi perantara terbaik menguruskan kehidupan kebiasaan baharu dalam suasana pandemik dan pasca-COVID-19. Demi menjaga kelestarian dan kemampanan kehidupan dunia hari ini,
+keperluan penggunaan teknologi digital menjadi kaedah penyampaian yang tidak boleh diasingkan lagi, “Bagai aur dengan tebing”.
+$$20
+<P>
+Pada masa yang sama, kefahaman tentang perkembangan dan kemajuan digital masih kurang jelas. Hal ini demikian kerana perkembangannya yang begitu pantas dan kelihatan rumit hingga menimbulkan kekeliruan dalam kalangan orang ramai. Sebenarnya, perubahan teknologi digital ini berlaku dalam tiga peringkat.
+<P>
+Peringkat pertama dikenali sebagai digitisation atau pendigitan. Peringkat kedua dikenali sebagai digitalisation atau pendigitalan. Peringkat ketiga dikenali sebagai digital transformation atau transformasi digital (rujuk Rajah 1).
+<P>
+Pendigitan ialah proses menukarkan semua bahan yang disimpan dalam bentuk tradisional seperti fail salinan keras (hard copy file) kepada bahan yang disimpan dalam bentuk digital. Misalnya, laporan yang disimpan dalam fail Word atau format dokumen mudah alih (portable document format (PDF)) dan kemudiannya disimpan dalam komputer peribadi atau komputer riba.
+<P>
+Peringkat pendigitalan pula melibatkan seseorang pengguna yang menggunakan alat teknologi maklumat untuk melakukan perubahan kepada sesuatu maklumat yang diperoleh secara rawak atau terpilih dalam alam maya. Misalnya, seseorang itu boleh mengumpulkan pelbagai maklumat mengenai permintaan terhadap sesuatu produk atau perkhidmatan dengan membuat pencarian Google melalui Internet.
+<P>
+Dalam contoh yang lain, jika penulis mempunyai maklumat mengenai ketidakhadiran staf
+di pejabat, penulis dapat mengetahui jumlah dan peratus mereka yang tidak hadir ke pejabat ketika cuti-cuti hujung minggu. Daripada maklumat tersebut, penulis dapat mengetahui bahagian yang suka bercuti dan sebagainya. Daripada maklumat tersebut, pencari maklumat boleh membuat analisis dan meramalkan permintaan produk atau perkhidmatan tersebut. Proses ini dikenali sebagai pendigitalan.
+<P>
+Transformasi digital (TD) ialah peringkat yang melangkau tahap pendigitalan. Bersandarkan teknologi digital, semua proses pengurusan organisasi diubah daripada kaedah tradisional kepada proses yang lebih bersepadu dan lengkap dari peringkat pembikinan sesuatu produk hingga penjualan produk tersebut kepada pengguna.
+<P>
+TD juga merupakan satu proses yang melibatkan usaha mengintegrasikan semua aktiviti
+agar berjalan secara bersepadu dengan menggunakan teknologi digital sebagai perantara dan pemangkin pelaksanaan aktiviti sehari-hari dengan cekap dan berkesan. TD melibatkan perubahan secara menyeluruh terhadap struktur operasi, sistem dan proses yang terlibat, termasuklah mengubah perlaksanaan strategi organisasi, budaya organisasi, libat urus pekerja dengan pelanggan dengan pengguna, penggunaan perisian teknologi yang sesuai, dan pembuatan keputusan bersandarkan analitik data (rujuk Rajah 2).
+$$21
+<P>
+Secara ringkas, TD bukan sahaja melibatkan pengguna aplikasi perisian teknologi sejajar dengan keperluan organisasi, tetapi juga usaha penyusunan semula proses dan operasi kerja, termasuklah penstrukturan semula siapa yang perlu membuat jenis kerja, mengubah sikap pekerja dan penglibatan pekerja dalam proses penyampaian perkhidmatan pelanggan, mengubah suai strategi penyampaian organisasi dan perkhidmatan serta membuat keputusan terbaik bersandarkan fakta daripada data yang diperoleh daripada analitik data. Oleh hal yang demikian, TD merupakan usaha mengubah semula rantaian aktiviti organisasi daripada asal hingga ke garis penamat dengan sepenuhnya.
+<P>
+TD yang melibatkan perubahan cara bekerja, peranan pekerja dan organisasi, serta kaedah operasi dan perniagaan atau perkhidmatan organisasi yang hendak ditawarkan, menyebabkan kadar mencapai kejayaan dalam usaha tersebut tidak begitu memberangsangkan. Berdasarkan kajian yang dijalankan oleh syarikat perunding tersohor, Boston Consulting Group (BCG) pada tahun 2020 yang melibatkan 800 orang pegawai syarikat yang merupakan klien mereka di seluruh dunia mendapati hanya 30% usaha transformasi digital berjaya dilaksanakan mengikut kriteria piawaian kejayaan yang ditentukan oleh mereka.
+<P>
+Piawaian tersebut, termasuklah keupayaan organisasi melakukan perubahan menyeluruh yang melibatkan pelbagai perkara yang kompleks, termasuklah libat urus staf, proses dan sistem operasi, prasarana, kemampanan, dan kapasiti melakukan inovasi pada masa depan.
+<P>
+Sebanyak 44% orang responden berjaya melakukan transformasi tetapi tidak mencapai sasaran yang dikehendaki dalam jangka pendek, tetapi boleh dicapai dalam jangka
+panjang. Sebanyak 26% orang responden berada pada tahap yang membimbangkan kerana tidak mencapai sasaran sebanyak 50% dan sukar mencapai matlamat dalam jangka panjang.
+<P>
+TD bukanlah satu usaha yang mudah yang hanya melibatkan penggunaan perisian teknologi terbaik, tetapi juga kesukaran mengubah minda staf, proses kerja, sistem penyampaian, dan sikap pelanggan dan pengguna yang sentiasa mengharapkan yang terbaik daripada pembekal atau organisasi yang menawarkan produk dan perkhidmatan.
+<P>
+Berdasarkan kajian yang dijalankan oleh Certified Practising Accountant (CPA) Australia
+di beberapa buah negara, termasuklah Malaysia dari bulan Mei hingga Julai 2022, sebanyak 45% daripada 820 orang responden menyatakan mereka mempunyai strategi transformasi digital. Manakala, sebanyak 32% orang responden menyatakan bahawa strategi transformasi digital penting dalam strategi organisasi. Oleh itu, jelaslah bahawa penyertaan dalam TD masih rendah walaupun terdapat kesedaran terhadap perkara tersebut.
+<P>
+Keadaan ini berlaku kerana TD melibatkan pengurusan perubahan atau change management organisasi secara menyeluruh, ibarat “Ingat ranting yang akan melenting, dahan yang akan mencucuk, duri yang akan mengait”. (maksudnya, selalu beringat akan segala bahaya dan rintangan apabila melakukan sesuatu aktiviti).
+<P>
+Kajian itu juga mendedahkan bahawa terdapat tiga faktor utama yang mendorong TD, iaitu untuk meningkatkan kecekapan (62%), menjimatkan kos (31%) dan COVID-19 (28%).
+Oleh hal yang demikian, terdapat beberapa faktor utama yang meletakkan transformasi digital sebagai satu tindakan yang mencabar. Cabaran tersebut dipaparkan dalam Rajah 3.
+<P>
+Sikap dan komitmen pemimpin dan pengurusan tertinggi merupakan satu daripada faktor utama yang menjayakan TD. Sokongan pemimpin dan pengurusan tertinggi wajib memberikan perhatian terhadap usaha tersebut supaya dapat dilaksanakan dengan penyertaan semua lapisan hierarki dalam organisasi dan memudahkan komunikasi antara jabatan dengan unit dalam sesebuah organisasi.
+<P>
+Gaya kepimpinan yang tegas serta iltizam untuk melihat agar sumber diagihkan dengan wajar dan sokongan padu daripada semua pihak sangat diperlukan
+$$22 
+untuk menjayakan segala usaha TD. Ketua eksekutif serta kumpulan pengurusan juga harus
+memainkan peranan proaktif mendahului kepimpinan digital ke arah mengutamakan semua
+aktiviti perubahan yang diperlukan untuk mencapai matlamat dan sasaran kerja yang mantap.
+<P>
+Kumpulan pengurusan organisasi juga perlu mendapat sokongan yang jitu daripada lembaga pengarah atau lembaga pemegang amanah institusi agar semua pelan dan tindakan strategi organisasi dapat mencapai usaha transformasi yang diingini. Sebagai pemimpin organisasi, setiap lapisan kumpulan tertinggi pengurusan harus dipertanggungjawabkan bersama-sama bagi mencapai sasaran yang diingini. Misalnya, pada tahun 2015, syarikat insurans Allianz membuat pengumuman bahawa inisiatif utama pertumbuhan adalah dengan menjadikan “perkembangan melalui digital” sebagai digital secara lalai (digital by default). Syarikat insurans ING pula mengutamakan “Mara Laju” (“Fast Forward”) sebagai usaha transformasi jenamanya.
+<P>
+Dengan adanya sikap dan komitmen kumpulan pengurusan, usaha TD boleh mencapai hasratnya sekiranya organisasi tersebut menzahirkan visi dan strateginya dengan jelas. Visi organisasi harus dikaji semula supaya hasrat membina impian baharu menjadi kenyataan dan boleh terhasil dengan baik. Wawasan ini perlu dalam menentukan hala tuju yang jelas, hasrat dan impian.
+<P>
+Organisasi akan berdepan dengan masalah kerana tidak mengubah visi atau wawasan terdahulu yang tidak sesuai dengan persekitaran semasa dan desakan gangguan teknologi. Hala tuju yang jelas akan membolehkan organisasi merancang strategi pelaksanaan yang kukuh bagi mencapai objektif. Hal ini akan menjimatkan penggunaan pelbagai sumber, sama ada kewangan ataupun tenaga pakar dan pekerja organisasi. Pernyataan semula visi dan strategi akan membolehkan organisasi mencapai matlamat digital dengan lebih jelas dan jitu. Proses pendigitalan akan menjadi lebih mudah kerana sasaran dapat diukur dengan nilai sasaran yang tepat dan berkesan.
+<P>
+Usaha transformasi digital juga perlu mengambil kira aspek struktur dan saiz organisasi. Struktur organisasi merujuk cara sesebuah organisasi mengagihkan aktiviti yang perlu dilaksanakan. Misalnya, siapakah yang perlu melakukan tugas dan jenis tugas? Sering kali struktur organisasi tidak diubah untuk disesuaikan dengan keperluan semasa dan aktiviti kerja baharu. Hal ini mengakibatkan proses untuk menjalankan sesuatu aktiviti tergendala. Hal ini demikian kerana terdapat beberapa aktiviti dalam proses kerja itu tergantung atau tertinggal tanpa disedari.
+<P>
+TD juga perlu mengambil kira saiz organisasi. Misalnya, sesebuah organisasi berskala kecil yang mempunyai 100 orang pekerja, mungkin mempunyai banyak halangan untuk melakukan TD dengan mudah berbanding dengan sesebuah organisasi berskala besar yang mempunyai lebih daripada 5000 orang pekerja. Hal ini demikian kerana kekangan kakitangan terlatih, sumber kewangan terhad dan kurangnya sokongan daripada rakan kongsi perniagaan atau perkhidmatan.
+<P>
+Organisasi berskala besar pula mungkin mempunyai kekangan lain seperti struktur organisasi yang besar lagi kompleks kerana saling berkaitan, kegagalan untuk mendapatkan kepakaran yang tepat dengan keperluan semasa, kekurangan sokongan dan kerjasama daripada pekerja. Oleh hal yang demikian, TD perlu mengambil kira kaedah yang sesuai dengan struktur serta saiz organisasi dan sektor aktiviti yang dijalankan supaya berjalan dengan lancar.
+<P>
+Satu daripada faktor yang menghalang kejayaan TD dalam organisasi ialah kewujudan budaya organisasi yang tidak sejajar dengan keperluan persekitaran digital. Budaya organisasi ialah satu amalan dan perlakuan berasaskan nilai bersama (iaitu, apa-apa yang dibolehkan dan apa-apa yang tidak dibolehkan) serta komitmen ahli organisasi dalam usaha mencapai matlamat dan objektif dalam tempoh tertentu.
+<P>
+Organisasi yang memiliki budaya yang dominan akan menghadapi masalah untuk membuat perubahan dengan segera. Hal ini demikian kerana usaha tersebut akan ditentang oleh sekumpulan pekerja yang taasub kepada budaya lama. Organisasi yang mempunyai budaya organisasi yang lemah atau tidak jelas juga akan menghadapi masalah untuk membuat perubahan yang melibatkan TD.
+<P>
+Berdasarkan kajian yang dijalankan oleh kumpulan perunding terkemuka seperti BCG, Forbes dan lain-lain, budaya merupakan penghalang utama untuk melakukan TD dengan jayanya. Oleh itu, keseimbangan perlaksanaan TD harus dilakukan dengan keprihatinan terhadap pola dan ciri budaya yang sesuai dengan suasana kerja organisasi tersebut. Oleh itu, TD amat memerlukan pembentukan budaya organisasi yang serasi dengan kelompok pekerja dan suasana persekitaran kerja komuniti tersebut.
+<P>
+Pemilihan dan penggunaan aplikasi perisian komputer dan penyelesaian teknologi maklumat sangat penting untuk memastikan kejayaan TD. Infrastruktur teknologi maklumat harus dibangunkan mengikut keperluan organisasi dan bukannya daripada pembekal yang menawarkan barangan dan perkhidmatan sedia ada di pasaran.
+<P>
+Kaedah inilah yang menyebabkan kos pembelian
+$$23
+dan pemilikan infrastruktur teknologi dan perisian menjadi mahal dan menghalang organisasi yang inginkan TD menangguhkan aktiviti TD. Isu ini mudah diselesaikan sekiranya organisasi berbincang dahulu dengan perunding pakar bidang subjek (subject matter expert) bagi mendapatkan maklumat awal mengenai keperluan sistem atau penyelesaian yang akan diperoleh kelak. Oleh hal yang demikian, perkhidmatan pakar teknologi maklumat dan komunikasi akan menjadi lebih mudah dan cepat yang menawarkan keperluan organisasi dengan berkesan.
+<P>
+Pemilihan peralatan dan perisian yang tidak relevan hanya akan meningkatkan kos dan pembaziran yang tidak wajar dengan kekangan sumber yang terhad ini. Sehubungan itu, pemilihan aplikasi perisian dan penyelesaian teknologi wajar dipastikan agar dapat menghalang penggodam komputer daripada merosakkan sistem dan menjaga keselamatan siber pada tahap terbaik.
+<P>
+Proses TD hanya akan mencapai hasrat dan matlamat organisasi sekiranya berupaya mengenal pasti bakat yang ada dalam kalangan staf dan kemahiran yang boleh digilap bagi melicinkan perjalanan pelbagai aktiviti transformasi. Jika organisasi tidak mempunyai sumber bakat tersebut, usaha melatih staf baharu atau menyediakan latihan lanjutan perlu dibuat bagi meningkatkan kemahiran dan kompetensi mereka secepat mungkin. Hal ini sering menjadi penghalang organisasi yang inginkan TD. Hal ini demikian kerana TD diinginkan berlaku seperti makanan segera yang mengakibatkan organisasi itu tidak mengambil tindakan positif mengasah bakat sedia ada dalam sumber manusia.
+<P>
+Meningkatkan kompetensi, kemahiran dan bakat sumber manusia merupakan pelaburan penting bagi menjamin kemampanan organisasi dan kelestarian pergerakan aktiviti institusi tersebut. Memiliki sumber manusia yang memiliki bakat, kompetensi dan kemahiran yang tinggi menjadi aset terpenting dalam mana-mana organisasi pada era digital untuk melonjakkan prestasi ke tahap yang cemerlang.
+<P>
+TD hanya akan mencapai hasrat dan matlamat yang diharapkan jika semua kelompok pemegang taruh mengambil peduli dan terlibat secara langsung dalam proses transformasi tersebut. Pemegang taruh yang terpenting selain kelompok penting dalam organisasi, adalah terdiri daripada kelompok pelanggan atau pengguna.
+<P>
+Pemegang taruh inilah yang akan memberikan maklum balas sama ada ingin menjadi rakan kongsi organisasi sebagai pembekal ataupun pengguna mutakhir barangan dan perkhidmatan. TD sering kali tidak mencapai hasrat yang disasarkan kerana gagal mengambil kira keperluan asas pengguna atau pelanggan. Hal ini disebabkan oleh komunikasi yang terhad dan hubungan dua hala yang tidak jelas serta berkesan antara pemegang taruh.
+<P>
+Perkara ini boleh dilakukan dengan mengadakan sesi makmal atau kumpulan tumpuan yang akan membincangkan keperluan TD organisasi seperti jenis perkhidmatan aplikasi perisian dan hubungan pelanggan dengan pengguna. Sesi libat urus bersama-sama pelbagai pemegang taruh, pelanggan dan pengguna juga dapat memudahkan organisasi mengenal pasti cara terbaik untuk melaksanakan TD mengikut keperluan semasa. Sesi seperti
+ini sering kali terabai atau tidak dilaksanakan. Hal ini demikian kerana pihak pembekal tidak mempunyai pengetahuan lengkap dan organisasi yang inginkan itu tidak mendapat saranan atau tidak diendahkan.
+<P>
+TD merupakan satu strategi utama pada masa ini yang perlu diberi keutamaan walaupun suasana persekitaran sosioekonomi negara dan dunia masih gawat. Inilah masa yang paling sesuai melakukan pelbagai perancangan dan pelan tindakan supaya semua pihak
+lebih bersedia untuk melonjakkan organisasi apabila suasana sosioekonomi dan geopolitik bertambah baik.
+<P>
+Inilah masa untuk kita merancang masa depan dengan keberanian yang tiada gentar dan membolehkan kita mencapai hasrat dan impian terbaik. Al-Quran mengingatkan manusia bahawa jalan untuk berubah kepada kebaikan tidak pernah tertutup, hingga hati manusia itu sudah benar-benar hitam dan dibutakan daripada kebenaran dalam ayat yang bermaksud:
+<P>
+(Balasan) yang demikian itu, ialah kerana sesungguhnya Allah tidak akan mengubah sesuatu nikmat yang telah dikurniai-Nya kepada sesuatu kaum hingga mereka mengubah apa-apa yang ada pada diri mereka sendiri. Dan, (ingatlah) sesungguhnya Allah Maha Mendengar lagi Maha Mengetahui.
+<P>
+(Surah al-Anfal 8:53)
+<P>
+Datuk Seri Dr. Md Zabid Haji Abdul Rashid ialah
+mantan Pengerusi, Chartered Management Institute (UK), Malaysia Board.
+$$24 
+<P>
+Bekerja Empat Hari Seminggu
+<P>
+Beberapa buah negara di Barat seperti United Kingdom (UK), Ireland, Amerika Syarikat, Kanada, dan Australia melaksanakan waktu bekerja empat hari seminggu. Pelaksanaannya diharapkan dapat "memberikan manfaat kepada semua orang" dengan meningkatkan produktiviti pekerja, meningkatkan keseimbangan kehidupan kerja dan tahap kebahagiaan, dan mengurangkan pengangguran.
+<P>
+Waktu bekerja empat hari seminggu berjaya dilaksanakan di UK dan Ireland. Hal ini demikian kerana produktiviti pekerja yang sangat tinggi, diukur sebagai Keluaran Dalam Negara Kasar (KDNK) sejam bekerja. Malah, produktiviti Ireland adalah antara yang tertinggi di dunia, mencecah USD125 (£103) sejam pada tahun 2019. Walaupun terdapat banyak perbincangan mengenai produktiviti UK yang bergelut untuk bersaing dengan ekonomi utama negara lain, tetapi produktiviti UK masih sangat tinggi dari segi keseluruhan, iaitu sebanyak USD54 sejam.
+<P>
+Bagi mengekalkan produktiviti melalui pelaksanaan waktu bekerja empat hari seminggu, pekerja perlu meningkatkan output sejam dengan ketara. Hal ini semata-mata kerana jumlah KDNK akan jatuh jika semua pekerja bekerja kurang daripada 20%. Pada tahun 1988, Jepun memendekkan minggu kerja daripada 46 jam kepada 30 jam.
+<P>
+Dakwaan bahawa golongan pekerja akan lebih gembira apabila bekerja empat hari seminggu dilihat seolah-olah mengabaikan Teori Hedonic Treadmill. Menurut teori ini, kebahagiaan tambahan merupakan fatamorgana. Mungkin ada sesetengah orang yang akan berasa lebih gembira dalam tempoh enam bulan pertama. Namun begitu, dalam tempoh yang lebih lama, mereka dikatakan akan kembali ke tahap kebahagiaan sebelumnya.
+<P>
+Pada tahun 2000, beberapa buah firma besar di Perancis mengurangkan waktu bekerja daripada 39 jam kepada 35 jam. Berdasarkan penilaian, tindakan tersebut gagal meningkatkan kebahagiaan pekerja. Bekerja empat hari seminggu mungkin memaksa sesebuah syarikat atau organisasi menggunakan khidmat pekerja sambilan bagi memastikan output tidak merosot, terutamanya dalam sektor perkhidmatan. Walau bagaimanapun, pekerjaan sambilan dikaitkan dengan "gaji rendah dan kontrak sementara". Keadaan ini akan menyebabkan pendapatan berkurangan, meningkatkan ketidakamanan pekerjaan dan mungkin melemahkan produktiviti.
+<P>
+Azizi Ahmad,
+Segambut Luar, Kuala Lumpur.
+$$25
+<P>
+Malaysia dan Sekuriti Makanan
+<P>
+Makanan merupakan keperluan asas manusia. Manusia memerlukan makanan yang seimbang untuk mendapatkan tenaga dan nutrien bagi kelangsungan hidup. Makanan yang baik bukan sahaja berzat, tetapi juga selamat daripada bahaya kimia, fizikal dan biologi dalam makanan.
+$$26 
+<P>
+Peningkatan penduduk dunia setiap tahun memberikan tekanan terhadap permintaan pelbagai sumber keperluan. Namun demikian, kekurangan bekalan makanan di dunia pada hari ini akan menimbulkan masalah kepada penduduk di seluruh dunia. Oleh itu, kekurangan makanan yang akan menyebabkan krisis makanan merupakan cabaran besar kepada semua negara di seluruh dunia.
+<P>
+Sekuriti Makanan di Malaysia
+<P>
+Pada dasarnya, konsep sekuriti makanan menurut Pertubuhan Makanan dan Pertanian atau Food and Agriculture Organization of The United Nations (FAO) merujuk keadaan semua orang yang mempunyai akses fizikal, sosial dan makanan yang mencukupi, selamat dan berkhasiat.
+<P>
+Menurut Kamarudin Othman dalam rencananya, “Sekuriti Makanan Malaysia” dalam Dewan Ekonomi, Mac 2022, sekuriti makanan merujuk ukuran ketersediaan dan keupayaan mendapatkan makanan yang diperlukan dalam kalangan masyarakat. Secara keseluruhannya, terdapat empat komponen utama dalam sekuriti makanan, iaitu:
+<P>
+1. Ketersediaan makanan Kesediaan kuantiti makanan yang mencukupi dan berkualiti yang dikeluarkan oleh pihak luar atau domestik. Pengeluaran makanan mestilah mencukupi mengikut keperluan mereka.
+<P>
+2. Kebolehcapaian makanan 
+Akses sumber makanan yang mencukupi oleh semua individu.
+<P>
+3. Penggunaan makanan 
+Penggunaan makanan yang lengkap dengan bekalan air yang bersih.
+<P>
+4. Kestabilan dan kemampanan makanan 
+Memastikan isi rumah mempunyai akses makanan ketika krisis ekonomi berlaku dan sebagainya.
+<P>
+(Sumber: Kerangka Sekuriti Makanan Negara, Kementerian Pertanian dan Industri Makanan (MAFI).
+<P>
+Kepentingan sekuriti makanan pada peringkat global menurut Parikh, K.S dan W. Tims dalam kajian mereka yang bertajuk “Food Consumption, Dietary Status and Chronic Hunger: An Assessment of its Extent and Policy Options” wajar ditangani dengan bijak dan berkesan demi kestabilan pasaran dan harga makanan. Oleh itu, kepentingan sekuriti makanan
+di Malaysia bertujuan memastikan bekalan makanan bagi keperluan negara mencukupi.
+<P>
+Selain itu, penanda aras antarabangsa sekuriti makanan, iaitu Global Food Security
+Index (GFSI) menunjukkan pemeringkatan Malaysia yang mencapai prestasi baik
+setelah berjaya di tempat ke-39 pada tahun 2021 berbanding dengan kedudukan di tempat ke-48 pada tahun 2020. Secara keseluruhannya, kedudukan sekuriti makanan Malaysia tetap berdepan dengan masalah defisit perdagangan makanan kerana kebergantungan Malaysia yang terlalu tinggi terhadap import bahan makanan.
+<P>
+Istilah “sekuriti makanan” di Malaysia menurut Tsubasa Nair dalam artikel bertajuk “Apa Itu Sekuriti Makanan?” diperkenalkan oleh Profesor Emeritus Dr. Barjoyai Bardai, penganalisis ekonomi. Oleh itu, “istilah sekuriti makanan” menurut beliau merujuk definisi sekuriti makanan yang ditetapkan oleh Pertubuhan Makanan dan Pertanian pada tahun 1974.
+<P>
+Selain itu, istilah “sekuriti makanan” menurut pandangan Dr. Barjoyai merujuk keadaan yang semua orang mempunyai makanan mencukupi, selamat, berkhasiat dan memenuhi keperluan diet untuk kehidupan yang aktif dan sihat setiap masa. Selain itu, sekuriti makanan dilihat dari segi ketersediaan, kebolehcapaian, penggunaan, dan kestabilan.
+Malah, ketersediaan fizikal menunjukkan keperluan makanan disediakan dengan mudah, manakala kebolehcapaian fizikal menunjukkan keperluan makanan mesti ada dan boleh diakses. Penggunaan makanan digunakan dengan cekap berdasarkan kestabilan bekalan makanan yang konsisten.
+<P>
+Status sekuriti makanan di Malaysia berdasarkan kajian Dr. Barjoyai menunjukkan bekalan makanan di Malaysia berada pada tahap tidak selamat meskipun terdapat tanah pertanian
+di Malaysia seluas lebih daripada 700 000 hektar. Jumlah ini masih tidak dapat memenuhi keperluan makanan domestik seperti beras. Namun begitu, pengeluaran makanan domestik di Malaysia memenuhi sebanyak 70% daripada keperluan negara.
+<P>
+Pengeluaran bekalan sayur-sayuran dihasilkan oleh Malaysia memenuhi sebanyak 44% keperluan domestik, iaitu buah-buahan sebanyak 78%, susu cair sebanyak 63% dan pengeluaran daging lembu sebanyak 22%. Manakala, pengeluaran daging, ayam, telur, dan ikan memenuhi sebanyak 90% keperluan negara.
+<P>
+Peratusan hasil pengeluaran makanan lain di Malaysia seperti pengeluaran cili mencatatkan sebanyak 31% daripada keperluan. Pengeluaran kubis bulat adalah
+$$27
+sebanyak 37%. Pengeluaran keledek pula adalah sebanyak 75%. Sementara itu, pengeluaran kelapa adalah sebanyak sebanyak 34%.
+<P>
+Cabaran sekuriti makanan di Malaysia merupakan agenda penting untuk mencapai sasaran kedua Matlamat Pembangunan Mampan atau Sustainable Development Goals (SDG),
+iaitu mencapai kelaparan sifar. Oleh itu, kepentingan rantaian pengeluaran makanan bertujuan memastikan sekuriti makanan dan meningkatkan nutrien rakyat Malaysia.
+<P>
+Sekuriti makanan di Malaysia kini menyaksikan transformasi dalam sektor pertanian, pertambahan jumlah penduduk dan krisis makanan. Transformasi sektor pertanian menyebabkan jumlah pengeluaran makanan semakin berkurangan. Hakikatnya, keadaan ini mengubah komposisi pertanian berasaskan makanan kepada industri tanaman seperti getah, koko dan kelapa sawit.
+<P>
+Krisis makanan akibat bencana alam seperti banjir, kemarau, letusan gunung berapi, dan gempa bumi menjejaskan sektor pertanian dan mempengaruhi kuantiti penawaran bahan makanan di pasaran dunia. Kawasan tanaman yang musnah mengambil masa diusahakan semula.
+<P>
+Ketidakstabilan bekalan makanan dunia yang melibatkan bekalan beras sejak krisis makanan pada tahun 2008 disebabkan oleh faktor ketidaktentuan alam seperti keadaan cuaca dan bencana alam.
+<P>
+Konflik Rusia–Ukraine yang tercetus pada 24 Februari 2022, ternyata meninggalkan kesan buruk terhadap ekonomi dunia. Selain itu, konflik Rusia–Ukraine menjejaskan bekalan makanan dunia.
+<P>
+Kedudukan Ukraine dan Rusia dalam eksport dunia menurut Madeline Berma dalam artikel beliau, “Konflik Rusia-Ukraine dan Dampak Ekonomi” dalam Dewan Ekonomi, Mei 2022 menyumbang sebanyak 30% daripada eksport gandum, 19% daripada eksport jagung dan 80% daripada eksport minyak bunga matahari. Malah, harga minyak bunga matahari mencecah USD2900 per tan hingga USD3000 per tan di Kesatuan Eropah.
+<P>
+Gangguan bekalan makanan meninggalkan kesan terhadap harga makanan dan bahan bakar. Peningkatan harga produk makanan di Asia oleh pengeluar makanan di Asia merupakan alasan yang diberi oleh pengeluar makanan apabila berdepan dengan kesukaran untuk menyerap peningkatan kos bahan mentah, logistik dan pembungkusan.
+Secara keseluruhannya, kenaikan harga makanan ayam seperti gandum memberikan kesan terhadap harga makanan dan harga barangan lain di Malaysia.
+<P>
+Usaha Menjamin Sekuriti Makanan di Malaysia
+<P>
+Majlis Tindakan Ekonomi yang diketuai oleh Perdana Menteri Malaysia, YAB Dato’ Sri Ismail Sabri Yaakob berusaha menjamin sekuriti makanan negara. Lima langkah utama yang diperkenalkan bertujuan memupuk kerjasama diraja dengan syarikat berkaitan dengan kerajaan negeri, kerjasama awam dan swasta, selain memberikan jaminan pasaran hasil pertanian yang diusahakan oleh para petani di Malaysia.
+$$28
+<P>
+Langkah pertama memperkenalkan harga siling yang bergantung pada faktor harga input dan reka bentuk bantuan berterusan yang menyasarkan golongan yang memerlukan. Selain itu, Dato’ Sri Ismail Sabri mencadangkan pemberian jaminan bantuan berterusan yang menyasarkan golongan yang memerlukan seperti pemindahan tunai dan perlindungan sosial. Bantuan ini bertujuan meningkatkan pendapatan selain menangani peningkatan kos sara hidup bagi isi rumah B40, termasuklah kumpulan mudah terjejas.
+<P>
+Pelaksanaan Program Pemerkasaan Ekonomi Komuniti Bandar dan Skim Pembangunan Kesejahteraan Rakyat di luar bandar dengan pengukuhan kos sebanyak 1.5 bilion ringgit bertujuan meningkatkan kebolehpasaran, kesejahteraan dan keperluan membeli makanan bagi keluarga B40.
+<P>
+Langkah kedua yang diperkenalkan oleh Majlis Tindakan Ekonomi bertujuan mengembangkan ekosistem agromakanan dengan rantaian bekalan makanan dengan kerjasama syarikat berkaitan kerajaan atau government-linked company (GLC) yang mempunyai kepentingan objektif komersial primer. Malah, langkah mengembangkan ekosistem agromakanan diusahakan oleh syarikat berkaitan kerajaan bertujuan memastikan pengeluaran hasil makanan pada tahap optimum. Tegasnya, bekalan makanan dan harga ayam boleh dikawal jika agensi kerajaan yang terlibat dalam ekosistem industri ternakan menyediakan bekalan ayam.
+<P>
+Peranan Kementerian Pertanian dan Industri Makanan bertanggungjawab dalam pembangunan sektor pertanian melalui pelaksanaan dasar dan program untuk meningkatkan pengeluaran makanan dalam negara seperti Dasar Pertanian Negara Pertama (1984–1991), Dasar Pertanian Negara Kedua (1992–1997), Dasar Pertanian
+Negara Ketiga (1998–2010), dan Dasar Jaminan Bekalan Makanan (2008–2010).
+<P>
+Hasilnya, sektor pertanian di Malaysia menurut penegasan Nor Azlina Saari dalam artikelnya yang bertajuk “Pertanian Pintar Pemacu Agromakanan Negara” memainkan peranan penting dalam sektor pengeluar utama makanan negara. Sektor yang meliputi tiga subsektor utama, iaitu tanaman, ternakan dan perikanan ini berjaya menyumbang sebanyak 7.4% Keluaran Dalam Negara Kasar (KDNK) pada tahun 2020.
+<P>
+Pelaksanaan Pelan Tindakan Dasar Sekuriti Makanan Negara 2021–2025 yang merangkumi lima teras strategik,15 strategi dan 96 inisiatif ini dijangka mengekalkan kesinambungan bekalan makanan negara pada setiap masa ketika menghadapi situasi di luar jangkaan berdasarkan gambar rajah Objektif Pelan Tindakan Dasar Sekuriti Makanan Negara (2021–2025).
+<P>
+Penggubalan Dasar Agromakanan Negara 2021–2030 merupakan usaha kerajaan bagi menjamin sekuriti makanan menerusi transformasi sistem makanan negara. Selain itu, penggubalan Dasar Agromakanan Negara 2021–2030 ini mendukung aspirasi dan hala tuju sektor agromakanan negara agar lebih mampan, berdaya tahan dan berteknologi tinggi untuk memacu pertumbuhan ekonomi, meningkatkan kesejahteraan rakyat, mengutamakan sekuriti makanan, dan nutrisi makanan negara.
+<P>
+Kepentingan Dasar Agromakanan Negara 2021–2030 merupakan persediaan bagi menghadapi cabaran krisis global pada masa depan. Pelaksanaan Dasar Agromakanan Negara 2021–2030 merealisasikan Wawasan Kemakmuran Bersama 2030, Rancangan Malaysia Lima Tahun, Dasar Revolusi Perindustrian Keempat Negara, dan Rangka Tindakan Ekonomi Digital Malaysia.
+<P>
+Kementerian Pertanian dan Industri Makanan Malaysia sentiasa memastikan bahawa bekalan makanan di Malaysia sentiasa mencukupi dan stabil. Hasilnya, perancangan strategik Kementerian Pertanian dan Industri Makanan Malaysia berjaya mewujudkan negara pertanian menerusi Dasar Agromakanan Negara 2021–2030. Dasar ini merencanakan proses pengeluaran makanan dengan lebih baik berdasarkan lima teras utama, lapan komoditi makanan utama pilihan rakyat.
+<P>
+Pelaksanaan Dasar Agromakanan Negara 2021–2030 menyatukan semua pihak berkepentingan demi mencapai kerjasama berdasarkan kepelbagaian trend yang berupaya meletakkan sektor agromakanan pada tahap terbaik dalam indeks sekuriti makanan global berteraskan kesejahteraan rakyat sebagai asas pertumbuhan. Jelaslah bahawa, kepentingan sektor agromakanan dapat memacu pertumbuhan ekonomi dan meningkatkan mutu sekuriti makanan di Malaysia.
+$$29
+<P>
+Pemulihan Ekonomi
+<P>
+Pandemik COVID-19 hingga tahun 2021 memberikan dampak yang mendalam terhadap ekonomi global. Pemerintah dari berbagai-bagai negara di dunia melakukan langkah mitigasi untuk mempercepat pemulihan sektor ekonomi. Rencana ini membincangkan langkah dan prestasi Malaysia dari segi pemulihan ekonomi.
+$$30 
+<P>
+Perbincangan ini dibahagikan kepada dua bahagian. Bahagian pertama membincangkan sepintas lalu pencapaian ekonomi Malaysia sebelum berlakunya krisis akibat penularan COVID-19. Bahagian kedua, menganalisis prestasi pemulihan ekonomi Malaysia.
+<P>
+Jika dianilisis prestasi ekonomi Malaysia sejak sebelum tahun 2019, ternyata negara menunjukkan pencapaian yang baik. Walaupun Malaysia melalui lima krisis ekonomi pada tahun 1975, 1985, 1998, 2021, dan 2009, pertumbuhan besar Keluaran Dalam Negara Kasar (KDNK) adalah antara yang tertinggi di dunia, iaitu sebanyak 6.1% secara purata.
+<P>
+Kadar ini lebih tinggi berbanding dengan angka dunia, iaitu sebanyak 3.1%, negara maju sebanyak 2.6% dan negara membangun sebanyak 2.9%. Dua tahun sebelum penularan COVID-19, Malaysia mencatatkan kadar KDNK sebanyak 5.7% pada tahun 2017 dan sebanyak 4.7% pada tahun 2018.
+<P>
+Kadar inflasi dari tahun 1970 hingga 2019, didapati rendah dan stabil. Berdasarkan Laporan Penemuan Utama oleh Jabatan Perangkaan Malaysia, kadar inflasi pada tahun 2019 adalah pada 0.7%, iaitu adalah lebih rendah berbanding pada tahun 1998 (5.2%).
+<P>
+Jabatan Perangkaan Malaysia juga melaporkan bahawa pertumbuhan perbelanjaan penggunaan meningkat lebih cepat berbanding dengan kadar inflasi pada tempoh yang sama. Hal ini demikian kerana kenaikan pendapatan adalah lebih tinggi daripada perbelanjaan. Dari segi kemiskinan, Malaysia berjaya mengurangkan kadar kemiskinan mutlak daripada 49.3% pada tahun 1970 kepada 5.6% pada tahun 2019 (Malaysia: Laporan Separuh Penggal Rancangan Malaysia Kelapan).
+<P>
+<P>
+Dari segi kedudukan antarabangsa, Malaysia terus mengekalkan daya saingannya. Menurut Global Competiveness Report, Malaysia menduduki tempat ke-25 daripada 140 buah negara dari segi daya saingan. Dari segi International Living 2019, Malaysia menduduki tempat ke-5 sebagai destinasi terbaik untuk besara daripada aspek kewangan, kesihatan, gaya hidup dan tadbir urus.
+<P>
+Malaysia juga diklasifikasikan sebagai tempat yang menarik untuk menjalankan perniagaan. Menurut Laporan Doing Business 2019, Malaysia menduduki tempat ke-15 daripada 190 buah negara yang paling mudah untuk menjalankan perniagaan.
+<P>
+CEOWORLD Magazine pula meletakkan Malaysia di tempat pertama daripada 67 buah negara untuk pelaburan dan menjalankan perniagaan. Menurut Jabatan Perangkaan Malaysia (2019) Pelaburan Langsung Asing meningkat daripada RM15.4 bilion pada
+tahun 2005 kepada RM31.7 bilion pada tahun 2019. Peace Global Index 2018 meletakkan Malaysia pada tangga ke-25 daripada 163 buah negara yang paling aman di dunia.
+<P>
+Malaysia didapati menunjukkan pencapaian yang baik dari segi pertumbuhan ekonomi seperti yang digambarkan berdasarkan peningkatan KDNK, pengurangan kadar kemiskinan, dan destinasi pelaburan. Namun begitu, terdapat beberapa aspek, yang perlu ditambah baik. Antaranya termasuklah dari segi rasuah, pengurusan alam sekitar, kesejahteraan sosial, pembangunan manusia, dan pendidikan.
+<P>
+Berdasarkan Corruption Perception Index 2019, Malaysia berada di tangga ke-51 daripada 180 buah negara. Kedudukan Malaysia dari segi rasuah, semakin menurun sejak tahun 2015. Hal ini disebabkan oleh persepsi negatif terhadap pemerintah. Dari segi pengurusan
+$$31
+alam sekitar, Malaysia mencatatkan prestasi yang kurang memuaskan.
+<P>
+Berdasarkan Global Sustainability Index yang mengukur pencemaran, perubahan iklim, dasar, tenaga, dan biodiversiti, Malaysia berada di kedudukan ke-132. Dari segi pembangunan sumber manusia, Indeks Program Pembangunan Pertubuhan Bangsa-Bangsa Bersatu atau United Nations Development Programme (UNDP) Human Development Index menunjukkan dari tahun 1990 hingga 2019, Malaysia mencatatkan peningkatan skor daripada 0.643 kepada 0.810, iaitu peningkatan sebanyak 26.0%. Walau bagaimanapun, Malaysia masih berada di tangga yang lebih rendah daripada purata dunia.
+<P>
+Dari segi kemakmuran, berdasarkan Legatum Prosperity Index, Malaysia berada pada tangga ke-41 daripada 149 buah negara pada tahun 2019. Indeks ini menunjukan bahawa Malaysia mencatatkan prestasi yang rendah dalam kategori kebebasan persendirian, keselamatan, keadaan penginapan, dan pendidikan prasekolah dan asas.
+<P>
+Malaysia terjejas oleh kelima-lima krisis ekonomi. Walau bagaimanapun, Malaysia pantas bangkit semula daripada krisis. Hal ini disebabkan oleh daya tahan ekonomi negara. Bahagian seterusnya menganalisis kedudukan ekonomi Malaysia dari segi pemulihan.
+<P>
+Bagi memulihkan ekonomi negara dengan segera daripada keterpurukan akibat COVID-19, kerajaan melaksanakan Pelan Pemulihan Negara (PPN). PPN merupakan langkah keempat dalam Strategi Pemulihan Ekonomi Negara 6R untuk memerangi pandemik ini. Ketegasan, Ketahanan, Memulakan Semula, Pemulihan, Memperkasakan, dan Menyusun Semula akan diintegrasikan sepenuhnya dengan inisiatif Memperkasa di bawah Belanjawan 2022 dan inisiatif Menyusun Semula di bawah Rancangan Malaysia Ke-12.
+<P>
+Secara khusus, PPN memfokuskan (a) memperkukuh respons penjagaan kesihatan, dan (b) membantu rakyat dan perniagaan. Bagi Belanjawan 2022, terdapat tiga fokus utama, iaitu:
+<P>
+1. Recovery – memacu pemulihan ekonomi 
+Langkah ini melibatkan merangsangkan pertumbuhan dan memudahkan pemulihan sektor utama. Langkah ini juga melibatkan pemulihan sektor dan segmen yang terjejas oleh COVID-19. Di samping itu, langkah ini mengekalkan dasar pengembangan fiskal untuk menyokong pemulihan ekonomi.
+<P>
+2. Resilence – membina semula ketahanan 
+Langkah ini dilakukan dengan meneruskan fokus kepada kapasiti sistem penjagaan kesihatan, memperluas skop penjagaan sosial, dan membina semula keterangkuman melalui pendigitalan. Untuk membina semula ketahanan, usaha dan tumpuan diberi untuk membangunkan semula ketahanan kewangan dan fiskal melalui Akta Tanggungjawab Fiskal yang baharu.
+<P>
+3. Reform – memangkin penyusunan semula dengan mencari sumber pertumbuhan baharu daripada aktiviti nilai tambah yang lebih tinggi 
+Langkah seterusnya ialah membangunkan keupayaan dan bakat tersedia masa hadapan rakyat Malaysia, peralihan ke arah ekonomi hijau dan transformasi syarikat berkaitan kerajaan dan penyampaian perkhidmatan awam melalui pendekan seluruh negara.
+<P>
+Seterusnya, dianalisis prestasi Malaysia hingga kini setelah perlaksanaan pelan pemulihan. Prestasi ekonomi negara dilihat beransur pulih dan mula mengembang berdasarkan pelbagai petunjuk. Ekonomi Malaysia meneruskan momentum pemulihan dengan partumbuhan KDNK sebanyak 5.0% bagi suku pertama tahun 2022, dan sebanyak 8.9% bagi suku kedua tahun 2022.
+<P>
+Ekonomi Malaysia lebih kukuh berbanding dengan prestasi ekonomi beberapa buah negara maju dan serantau China (0.4 %), Amerika Syarikat (AS), iaitu sebanyak 1.6%, Kesatuan Eropah (4.0%), Singapura (4.4%), dan Indonesia (5.4%). Dengan prestasi ekonomi yang kukuh, Malaysia mampu mencapai unjuran KDNK rasmi tahun 2022, iaitu antara 5.3% hingga 6.3%.
+<P>
+Unjuran ini selari dengan unjuran Tabung Kewangan Antarabangsa (IMF), iaitu sebanyak 5.7% dan Bank Dunia, sebanyak 5.5%. Prestasi ekonomi yang memberangsangkan antara
+$$32 
+lain adalah dihasilkan oleh dasar fiskal yang mengembang melalui Belanjawan 2022,
+limpahan daripada pakej bantuan serta rangsangan ekonomi, Belanjawan 2021, dan dasar monetari yang kekal akomodatif.
+<P>
+Pertumbuhan ekonomi ini juga disebabkan oleh pembukaan semula ekonomi sepenuhnya
+dan sempadan antarabangsa. Hal ini mendorong pertumbuhan penggunaan swasta sebanyak 18.3% yang menjadi penyumbang utama KDNK. Selain itu, prestasi ekonomi yang baik disokong oleh pemulihan pasaran buruh yang berterusan dan peningkatan permintaan di dalam negara dan di luar negara, terutamanya melalui sektor perkhidmatan dan pembuatan.
+<P>
+Berdasarkan Jabatan Perangkaan Malaysia, pasaran buruh Malaysia terus bertambah baik pada suku kedua, tahun 2022. Kadar Penyertaan Tenaga Buruh (KPTB) naik sebanyak 0.9% kepada 69.2%, merekodkan kadar yang lebih tinggi berbanding dengan 69.1% sebelum pandemik pada suku keempat, tahun 2019.
+<P>
+Bilangan penduduk yang bekerja naik sebanyak 3.2% mencatatkan sebanyak 15.70 juta orang. Manakala, nisbah guna tenaga penduduk terus meningkat kepada 66.%. Sementara itu, bilangan penganggur berkurangan daripada 649 300 orang pada bulan April 2022 kepada 642 000 orang pada bulan Ogos 2022 dengan kadar pengangguran pada 3.9% iaitu kadar terendah yang direkodkan sejak pandemik COVID-19.
+<P>
+Indeks Pengeluaran Perindustrian (IPP) meningkat sebanyak 4.1% dari tahun ke tahun, didorong oleh pengeluaran produk elektrik dan elektronik yang mencatatkan pertumbuhan sebanyak 15.5%. Keadaan ini selari dengan jualan sektor pembuatan yang berjumlah RM142.0 bilion, meningkat sebanyak 15.7% dari tahun ke tahun.
+<P>
+Pasaran modal domestik didapati kekal teratur dengan pasaran ekuiti mencatatkan aliran masuk tunai bersih sebanyak RM6.3 bilion setakat bulan Julai 2022. Pasaran modal Malaysia turut berkembang dengan jumlah permodalan pasaran berjumlah RM1.79 trilion atau 116% daripada KDNK pada akhir tahun 2021.
+<P>
+Pengembangan berterusan pasaran modal domestik itu turut mewujudkan peluang simpanan alternatif serta instrumen pelaburan yang meluas untuk segmen runcit yang membolehkan penyertaan orang awam.
+<P>
+Petunjuk ekonomi yang dikeluarkan oleh Jabatan Perangkaan Malaysia pada bulan Jun 2022 merekodkan bahawa jumlah dagangan Malaysia meningkat sebanyak 43.4% dengan nilai RM270.4 bilion. Sebahagian besarnya disebabkan pertumbuhan eksport yang berkembang sebanyak 38.8% kepada RM146.2 bilion disokong oleh permintaan
+dari dalam negara dan luar negara, pertambahan perbelanjaan sektor awam dan swasta, dan pembukaan semula sempadan serta aktiviti ekonomi.
+<P>
+Malaysia diperkukuh oleh asas ekonomi yang kukuh, dan ekonomi sedang menuju pemulihan selepas melalui tempoh yang paling sukar berikutan pandemik COVID-19. Namun begitu, Malaysia masih berhadapan dengan pelbagai isu dan cabaran.
+<P>
+Indeks Pelopor (IP) Malaysia yang bertindak sebagai petunjuk pergerakan ekonomi ke depan secara keseluruhan bertumbuh perlahan kepada 6.9% pada bulan Mei 2022 bebanding dengan 15.7% pada bulan April 2022. Ketua Perangkawan Malaysia, Dato' Sri Dr. Mohd Uzir Mahidin berkata keadaan itu menyebabkan Malaysia dijangka akan menghadapi cabaran dalam mengekalkan momentum pemulihan.
+<P>
+Kesimpulannya, walaupun ekonomi Malaysia berada pada landasan pemulihan, tetapi ekonomi negara masih rapuh. Hal ini demikian kerana prestasi ekonomi dibayangi kesuraman ekonomi global, kemelesetan ekonomi AS, perang tarif AS–China, krisis Rusia–Ukraine, peningkatan wabak COVID-19 di China, kenaikan kadar inflasi serta
+kos sara hidup, dan pertumbuhan ekonomi global yang semakin perlahan.
+<P>
+Dato Dr.Madeline Berma ialah Felow Akademi Sains Malaysia. Beliau juga Profesor Kehormat Universiti Malaysia Sarawak.
+$$33
+<P>
+Wanita dalam Proses Pemulihan Ekonomi Negara
+<P>
+Wanita bukan sahaja mampu menjanakan pendapatan keluarga, malah wanita turut sama membantu membangunkan ekonomi negara. Wanita merupakan aset penting dalam pembangunan negara. Oleh itu, peranan wanita tidak seharusnya diabaikan.
+$$34
+<P>
+Golongan wanita menjadi sumber tenaga terpenting dalam meneruskan hala tuju pembangunan negara, iaitu yang berkaitan dengan pemerkasaan wanita. Hingga tahun 2020, jumlah golongan wanita di Malaysia adalah sebanyak 15.9 juta orang. Jumlah ini adalah kira-kira 47.7% daripada jumlah penduduk Malaysia. Dari segi nisbah, 110 orang lelaki berbanding dengan 100 orang wanita.
+<P>
+Dasar Wanita Negara (DWN) 1989 yang ditambah baik pada tahun 2009 memberikan penekanan terhadap isu peluang, cabaran dan persekitaran masa kini dan masa akan datang. Berdasarkan Rajah 1, Indeks Jurang Gender Malaysia (Malaysia Gender Gap Index (MGGI), 2016) menunjukkan bahawa purata skor bagi empat subindeks seperti peluang dan penyertaan ekonomi, pencapaian pendidikan, kesihatan dan kehidupan, dan penguasaan politik bagi Malaysia pada tahun 2016 ialah 0.692. Skor ini menunjukkan jurang kesaksamaan antara lelaki dengan wanita adalah sebanyak 69.2%.
+<P>
+Berdasarkan jurang kesaksamaan gender yang secara relatif tinggi di Malaysia, maka jurang ini perlu dirapatkan bagi memanfaatkan potensi golongan wanita untuk pembangunan negara.
+<P>
+Hasil kajian oleh Program Pembangunan Bangsa-Bangsa Bersatu atau United Nations Development Programme mendapati sumbangan wanita dalam pembangunan negara jarang-jarang dicerakinkan dalam angka rasmi negara. Hasil kajian Program Pembangunan
+Bangsa-Bangsa Bersatu mendapati bahawa golongan wanita menggunakan empat jam sehari untuk melakukan kerja rumah yang tidak berbayar dan tidak dikira dalam perangkaan output negara.
+<P>
+Dalam hal ini, selagi sumbangan seumpama ini tidak dikira dalam perangkaan rasmi, maka peranan wanita dalam negara akan dilihat sampingan yang tidak mempunyai nilai ekonomi tersendiri. Pada masa yang sama, terdapat beberapa strategi untuk mengupayakan golongan wanita tidak dibentuk dengan cara yang sistematik dan berkesan. Hal ini akan menjadi lebih sulit sekiranya isu wanita profesional yang mempunyai kemahiran tidak mempunyai program sokongan untuk mencapai keseimbangan kehidupan bekerja (work life balance) yang mampan.
+<P>
+Isu kesetaraan gender dari perspektif pendapatan
+<P>
+Berdasarkan perangkaan rasmi, pendapatan isi rumah diketuai wanita atau female headed household (FHH) mencatatkan purata pendapatan sebanyak 27.5% lebih rendah berbanding dengan isi rumah diketuai lelaki atau male headed household (MHH).
+<P>
+Keadaan ini berlaku kepada semua kaum, termasuklah Melayu, Cina dan India. Malah, peratus pendapatan menengah isi rumah diketuai wanita di bandar adalah sebanyak 27% lebih rendah berbanding dengan isi rumah diketuai lelaki. Sementara itu, pendapatan menengah isi rumah diketuai wanita di luar bandar adalah sebanyak 20% lebih rendah.
+<P>
+Selain itu, jika dilihat dari segi pendapatan menengah, pendapatan golongan isi rumah diketuai wanita yang paling tinggi adalah sebanyak 26% lebih rendah daripada isi rumah yang diketuai oleh lelaki. Pendapatan purata isi rumah diketuai wanita di negeri maju seperti Selangor dan Pulau Pinang turut mencatatkan perbezaan yang ketara.
+<P>
+Selangor mencatatkan pendapatan purata sebanyak RM8447.00 bagi isi rumah diketuai wanita. Isi rumah
+$$35
+diketuai lelaki pula mencatakan pendapatan purata sebanyak RM11 215.00. Sementara itu, di Wilayah Persekutuan Kuala Lumpur, perbezaan pendapatan menengah adalah sebanyak 18.9% antara isi rumah diketuai wanita dan isi rumah diketuai lelaki. Perbezaan ini meningkat kepada 22% jika dilihat dari segi pendapatan purata isi rumah.
+<P>
+Trend yang sama turut berlaku bagi isi rumah di Putrajaya yang merupakan kawasan golongan menengah atau pekerja di negara ini. Berdasarkan perangkaan rasmi, kedudukan wanita dalam pembangunan negara menunjukkan pencapaian yang kurang membanggakan.
+<P>
+Dalam Rancangan Malaysia Ke-12, kedudukan seumpama ini perlu memfokuskan agenda wanita dalam pembangunan negara. Namun begitu, kajian pada peringkat akar umbi atau mikro memberikan penjelasan sebab pencapaian ini tidak begitu memberangsangkan.
+<P>
+Berdasarkan kajian penulis dalam kalangan keluarga B40 di Permatang Pauh, Pulau Pinang pada tahun 2021, menunjukkan bahawa pulangan pelaburan dalam pendidikan bagi wanita dan lelaki dilihat berbeza. Skor pulangan pendidikan terhadap pendapatan khusus bagi golongan pekerja tidak mahir wanita adalah sebanyak 0.62. Skor pulangan pendidikan terhadap pendapatan khusus bagi golongan pekerja tidak mahir lelaki pula adalah sebanyak 0.73.
+<P>
+Berdasarkan kajian tentang daya tahan golongan peniaga kecil-kecilan di luar bandar semasa berhadapan dengan pandemik COVID-19 pula menunjukkan indeks daya tahan (resilience index) bagi peniaga wanita adalah lebih tinggi, iaitu sebanyak 0.672 berbanding dengan peniaga lelaki yang sebanyak 0.272. Di samping itu, keupayaan mencipta peluang pekerjaan untuk peniaga wanita di luar bandar adalah sebanyak 15% lebih tinggi daripada peniaga lelaki, terutamanya dalam kalangan pengusaha kecil-kecilan di luar bandar.
+<P>
+Sepintas lalu, isu gender dalam proses pembangunan negara berada dalam lingkaran ekonomi yang berpotensi besar, tetapi masih terperangkap dalam masalah struktural yang perlu diatasi melalui dasar yang lebih inklusif. Hasil kajian Pertubuhan Bangsa-Bangsa Bersatu pada tahun 2015 mendapati kegagalan menggunakan bakat dan kemahiran golongan wanita di Asia akan menyebabkan kerugian sebanyak USD50 bilion setahun.
+<P>
+Terdapat bukti empirikal yang menunjukkan bahawa kesetaraan gender dan pertumbuhan Keluaran Dalam Negara Kasar (KDNK) atau output negara berkorelasi rapat dan positif. Maknanya, semakin setara pencapaian gender dalam sesebuah masyarakat, maka masyarakat yang sama akan menjadi lebih maju, berpendidikan dan lebih sihat dari segi emosi dan jasmani.
+<P>
+Isu gender dalam pemulihan ekonomi luar bandar
+<P>
+Pada masa ini, wanita juga terpaksa menggalas tanggungjawab yang bersifat berbilang tugas (multitasking) yang memerlukan daya fikir yang cergas dan fokus yang mendalam. Hal ini, termasuklah usaha menguruskan keluarga serta keperluan pendidikan anak-anak untuk mencapai kecemerlangan dalam bidang akademik.
+<P>
+Sesungguhnya, peranan wanita (ibu) sangat penting
+$$36 
+dalam pendidikan anak-anak/ kanak-kanak. Hal ini demikian kerana keperluan pendidikan yang berubah dari segi kaedah, kandungan dan pendekatan bidang pendidikan. Sebagai contohnya, kaedah pengajaran secara dalam talian akan menjadi norma dunia pendidikan pada pelbagai peringkat pada masa akan datang.
+<P>
+Dalam hal ini, adakah golongan ibu bersedia untuk membantu anak-anak mereka beralih kepada kaedah secara dalam talian yang memerlukan logistik dan daya kreatif yang tinggi? Dalam konteks ini, pendidikan secara dalam talian di rumah serta persekitaran yang diwujudkan, bakal mengubah peranan wanita (ibu) pada masa akan datang.
+<P>
+Persediaan dan usaha membekalkan maklumat, kemahiran dan pengetahuan teknologi digital kepada golongan wanita, khususnya di luar bandar perlu dipertingkat bagi menghadapi evolusi pendidikan dunia maya yang bakal berlaku pada masa depan. Bidang keusahawanan merupakan platform yang sudah wujud dan berpotensi besar dalam membangunkan ekonomi negara, amnya dan ekonomi di luar bandar, khususnya.
+<P>
+Dalam konteks ini, di kawasan luar bandar, bidang keusahawanan yang boleh dibangunkan dan diterokai adalah berasaskan makanan, pelancongan dan pertanian moden. Hal ini demikian kerana bidang ini sinonim dengan kekuatan ekonomi setempat. Walau bagaimanapun, pelbagai isu struktural masih wujud seperti masalah membesarkan pasaran dan operasi berskala kecil yang terbatas kepada pasaran setempat.
+<P>
+Capaian pasaran yang terbatas disebabkan oleh faktor modal dan infrastruktur teknologi yang belum dibangunkan secara menyeluruh. Daya maju perniagaan sedia ada terhalang disebabkan oleh kaedah lama, terutamanya dari segi pemasaran, pengurusan model perniagaan dan keupayaan mendapat bahan input yang diperlukan dalam perniagaan. Walau bagaimanapun, model usahawan wanita di luar bandar mempunyai kekuatan tersendiri. Misalnya, produk pelancongan yang dibangunkan boleh mewujudkan peluang pekerjaan kepada anak-anak muda atau ibu tunggal yang tinggal di dalam kawasan yang sama.
+<P>
+Skala perusahaan yang tidak besar menyebabkan keupayaan untuk menambahkan pekerja sangat terbatas. Namun begitu, amalan bekerja secara separuh masa dalam kalangan suri rumah di luar bandar berperanan meningkatkan sumbangan golongan wanita dalam ekonomi tempatan.
+<P>
+Berdasarkan kedudukan ini, model usahawan di kawasan luar bandar yang dimiliki
+oleh golongan wanita perlu dikembangkan melalui latihan, skim usahawan pembimbing dan sokongan pemasaran selain penggunaan platform digital yang meluas dan bersesuaian.
+<P>
+Pandemik COVID-19 juga mengubah persepsi rakyat Malaysia tentang bidang kerjaya yang boleh diterokai secara meluas. Satu trend yang berlaku ialah golongan profesional muda dan golongan wanita membuat penghijrahan balik (reverse migration) untuk memulakan kerjaya di luar bandar.
+<P>
+Seandainya senario ini tekal dan berterusan, maka penghijrahan balik dilihat berupaya memulihkan ekonomi negara untuk jangka panjang. Maka, landskap ekonomi di luar bandar akan turut berubah dengan kewujudan pemain industri dan pelabur yang sanggup mengambil kesempatan meskipun risiko perniagaan tetap ada.
+<P>
+Berdasarkan kajian lapangan penulis, pemain baharu merupakan golongan wanita muda dan aktif. Sementara itu, golongan belia terdiri daripada mereka yang mempunyai pendidikan tinggi. Banyak orang yang terlibat dalam bidang keusahawanan seperti pertanian, ekopelancongan berimpak tinggi dan perkhidmatan sokongan berdasarkan pencapaian, boleh dikatakan berjaya dan mampu menguruskan perniagaan dengan baik dan berdisplin. Namun, terdapat jurang sosial yang ketara kerana golongan ini sukar terlibat dengan masyarakat setempat kerana faktor sikap dan nilai yang berbeza.
+<P>
+Berdasarkan pemerhatian penulis sewaktu menjalankan kajian lapangan, keadaan ini menjadi halangan yang besar dalam usaha membangunkan kaum wanita yang memerlukan intervensi yang berbeza agar menjadi lebih holistik. Sumbangan golongan wanita harus dilihat dalam konteks masyarakat masa depan yang juga berhadapan dengan cabaran dan perubahan yang berisko tinggi.
+<P>
+Sebagai langkah ke depan, DWN juga perlu menekankan usaha menggembleng
+tenaga dalam konteks modal insan yang berpengetahuan dan berkemahiran. Usaha mewujudkan organisasi sosial demi melahirkan tokoh atau ikon wanita dalam kalangan komuniti, terutamanya di luar bandar sangat diperlukan untuk membentuk gerakan sosial yang agresif dan mempunyai kaitan dengan nilai penduduk setempat. Pendekatan ini mampu membangunkan aspek kepimpinan tempatan yang boleh menjadi medium komunikasi dua hala antara agensi kerajaan dengan komuniti sedia ada.
+$$37
+<P>
+Pembangunan program digital dan keusahawanan perlu menitikberatkan ekonomi rumah tangga sebagai teras untuk membangunkan sumber dan tahap sosioekonomi keluarga. Aplikasi komuniti dan keluarga perlu dibangunkan dengan lebih banyak untuk menyampaikan maklumat yang berintensif ilmu untuk memperkasakan wanita. Sebagai contohnya, dalam menguruskan keluarga dan menjanakan pendapatan sampingan untuk meningkatkan status sosioekonomi keluarga.
+<P>
+Program inovasi sosial melalui teknologi digital perlu diperkenalkan untuk meningkatkan kesedaran dan penglibatan wanita dalam bidang keusahawanan dan kemahiran yang merupakan teras pembangunan komuniti di luar bandar.
+<P>
+Krisis ekonomi pasca-COVID-19 menyaksikan sistem pendidikan negara bersifat maya. Perubahan ini wajar diterima secara terbuka oleh semua pihak.
+<P>
+Isu berkaitan dengan keupayaan mengakses maklumat, teknologi dan komunikasi dengan cekap melalui teknologi terkini yang melibatkan sekolah di luar bandar memerlukan penyelesaian secara tuntas. Golongan wanita, khususnya kaum ibu perlu dibekalkan dengan ilmu formal dan tidak formal bagi merapatkan jurang digital dalam bidang pendidikan yang dikaitkan dengan mobiliti sosial komuniti di luar bandar.
+<P>
+Pendekatan inovasi sosial boleh digunakan untuk membina gerakan akar umbi yang melibatkan perubahan sikap, minda dan jati diri yang berdaya tahan, kreatif dan berpandangan jauh. Isu gender dalam proses pembangunan negara tidak semestinya memaksa negara untuk mengubah haluan dan prinsip perancangan pembangunan secara ekstrem atau radikal.
+<P>
+Dalam konteks pemulihan ekonomi pasca-COVID-19, peranan Kementerian Pembangunan Wanita, Keluarga dan Masyarakat perlu diperkukuh untuk terus menonjolkan kepentingan golongan wanita dalam membuat keputusan di setiap institusi dan lapisan masyarakat. Tidak ada keputusan yang boleh dianggap remeh atau terlalu kecil dalam usaha memulihkan ekonomi sama ada pada peringkat keluarga mahukan negara.
+<P>
+Proses pertumbuhan dan keputusan yang lebih inklusif melalui pelaksanaan dasar mesra gender tidak semestinya memerlukan penambahan sumber kewangan atau pembiayaan yang berlebihan hingga mengorbankan keutamaan yang lain. Sebagai penutup, pemulihan ekonomi negara dengan membawa bersama-sama agenda wanita dalam pembangunan perlu dilakukan dalam konteks pengurusan dan perbelanjaan yang berhemah agar. Hal ini supaya sebarang ketirisan atau penyalahangunaan tidak akan membebankan rakyat.
+<P>
+Profesor Fatimah Kari
+ialah Penasihat Penyelidikan di Dialog Peradaban, Universiti Malaya.
+$$38 
+$$39
+<P>
+Masalah Dadah Merugikan Negara
+<P>
+Masalah penyalahgunaan dadah di Amerika Syarikat (AS) bermula sejak era Perang Saudara (1861–1865). Ketika itu, candu disalahgunakan. Kokain pula mula digunakan pada tahun 1880-an. Dadah terlarang di AS mewujudkan industri pasaran gelap yang besar yang dianggarkan bernilai antara USD200 bilion hingga USD750 bilion setahun.
+$$40 
+<P>
+Penyalahgunaan dadah mengakibatkan masyarakat AS mengalami kerugian sebanyak USD181 bilion setahun. Jumlah ini melibatkan kos penjagaan kesihatan, kehilangan produktiviti di tempat kerja, penguatkuasaan undang-undang, dan pengemukaan kes
+ke mahkamah.
+<P>
+Dasar Penggunaan Dadah Persekutuan yang pertama di AS dikenali sebagai Akta Narkotik Harrison. Akta tersebut yang diluluskan pada tahun 1914 itu mengehadkan penjualan dan penghasilan heroin, kokain, morfin, dan marijuana. Namun begitu, permintaan terhadap dadah di AS meningkat pada tahun 1960-an. Hal tersebut menyebabkan pentadbiran Johnson meluluskan Akta Pemulihan Penagih Narkotik 1966.
+<P>
+Presiden Richard Nixon mengisytiharkan penyalahgunaan dadah sebagai musuh nombor satu AS pada tahun 1971. Pada tahun 1981, AS memperuntukkan USD1 bilion bagi kawalan
+dan pencegahan penyalahgunaan dadah. Menjelang tahun 2020, jumlah peruntukan meningkat hingga USD34.6 bilion. Peruntukan tahun 2022 pula berjumlah USD41 bilion.
+<P>
+Penyalahgunaan dadah di AS mencatatkan sebanyak 1.25 juta orang ditahan setiap tahun kerana menggunakan atau memiliki dadah terlarang. Kebanyakan dadah terlarang diseludupkan ke AS melalui sempadan barat daya yang seluas 2000 batu persegi, iaitu antara AS dengan Mexico.
+<P>
+Kartel dadah di Mexico menggunakan pelbagai kaedah untuk membawa dadah terlarang ke AS. Antara kaedah tersebut, termasuklah menggunakan keldai dadah, terowong, bot, kereta
+api, pesawat, dan perkhidmatan kiriman cepat. Hasil jualan dadah di AS oleh kartel dadah Mexico dianggarkan bernilai USD19 bilion hingga USD29 bilion setahun. Antara dadah yang dijual oleh kartel Mexico di AS, termasuklah marijuana, kokain, metamfetamin, dan heroin.
+<P>
+Bagi memerangi kartel dan kegiatan pengedaran dadah, Presiden Mexico, Felipe Calderon mengatur gerak lebih 6500 orang tentera ke negeri Michoacan pada 11 Disember 2006.
+Pada bulan Februari 2007, lebih daripada 20 000 orang tentera Mexico dan Biro Penyiasatan Persekutuan diatur gerak ke seluruh negara.
+<P>
+Atur gerak tentera pada tahun 2006 menandakan permulaan Perang Dadah Mexico. Perang dadah mengorbankan 2837 orang pada tahun 2007. Angka kematian akibat perang dadah meningkat hingga 6844 orang pada tahun 2008. Antara yang terbunuh pada tahun 2008 ialah individu yang terlibat dengan operasi pembanterasan kartel dadah seperti Roberto Velasco Bravo.
+<P>
+Bravo merupakan pengarah siasatan bagi jenayah terancang. Ketua Polis Persekutuan Mexico, Edgar Eusebio Millan Gomez dan komander pasukan polis penyiasat Mexico City,
+Esteban Roble Espinosa turut terbunuh. Kerajaan Mexico melaporkan bahawa kematian akibat perang dadah adalah sebanyak 9635 orang sepanjang tahun 2009.
+<P>
+Sepanjang tempoh perang dadah, pihak berkuasa Mexico berjaya menahan atau membunuh ketua dan ahli kartel. Ahli kartel tersebut, antaranya termasuklah Alfredo Beltran Leyva, Arturo Beltran Leyva, Carlos Beltran Leyva, Braulio Arellano Dominguez, Pedro Roberto Velazquez Amador, Manuel Garibay Espinoza, Ignacio "Nacho" Coronel Villarreal,
+Sergio Villarreal, Antonio Ezequiel Cardenas Guillen, Flavio Mendez Santiago, Mario Jimenez Perez, Marcos Carmona Hernandez, Martin Omar Estrada Luna, Jose de Jesus Mendez Vargas, Jesus Enrique Rejon Aguilar, Moises Montero Alvarez, Mario Cardenas Guillen, Nazario Moreno Gonzalez, Hector Beltran Leyva, dan Joaquin "El Chapo" Guzman. <P>
+Dari tahun 2006 hingga 2019, perang dadah mengakibatkan lebih daripada 200 000 kematian. AS memperuntukkan USD2.5 bilion kepada Mexico melalui Inisiatif Merida sejak tahun 2008. Inisiatif tersebut merupakan kerjasama AS dan Mexico untuk memerangi jenayah terancang dan keganasan yang berkaitan.
+<P>
+Pada tahun 2013, kos membanteras kartel dadah yang berkuasa berjumlah USD172.7 bilion. Pembanterasan dan kerjasama antara negara tidak melemahkan kegiatan kartel dadah Mexico seperti Beltran Leyva, Cartel Jalisco New Generation, Guerreros Unidos,
+Gulf Cartel, Juarez Cartel and La Linea, La Familia Michoacana, Los Zetas, Sinaloa, dan Tijuana/Arellano Felix Cartel yang masih aktif dalam kegiatan penyeludupan dadah.
+<P>
+Penyalahgunaan dadah di negara ini pula wujud sejak era sebelum merdeka. Ketika itu penduduk Tanah Melayu berdepan dengan masalah ketagihan candu. Kedudukan Malaysia yang berhampiran dengan kawasan Segi Tiga Emas, membolehkan dadah mudah diseludupkan ke negara ini melalui negara Thai.
+<P>
+Kawasan Segi Tiga Emas yang seluas 150 000 batu persegi terletak di Myanmar, negara Thai dan Laos. Istilah
+$$41
+“Segi Tiga Emas” diilhamkan oleh Timbalan Setiausaha Negara AS, Marshall Green pada 12 Julai 1971. Kawasan penanaman utama pokok popi di Segi Tiga Emas di negara Thai berpusat di wilayah Chiang Mai, Chiang Rai, Mae Hong Son, dan Nan.
+<P>
+Harga dadah yang tinggi di pasaran tidak menghalang pengguna “setianya” mendapatkan bekalan. Sebagai contoh harga sekilogram ganja di Malaysia bernilai RM2000.00 pada tahun 2016, RM3000.00 (2017), RM2400.00 (2018), RM2500.00 (2019), dan RM2500.00 (2020). Harga candu dan kokain bernilai RM20 000.00 sekilogram pada tahun 2016, dan sebanyak RM200 000.00 sekilogram pada tahun 2020. Metamfetamin berkristal (crystalline) pula bernilai RM70 000.00 sekilogram pada tahun 2016 dan 2017, RM50 000.00 (2018 dan 2019) dan RM40 000.00 (2020). Manakala, sekilogram ketamin bernilai RM45 000.00 pada tahun 2016, 2017 dan 2019, RM53 000.00 (2018), dan RM55 000.00 (2020).
+<P>
+Permintaan yang tinggi terhadap dadah terlarang membuka ruang pasaran dengan pesat. Sindiket dadah di Asia Tenggara meraih keuntungan lebih daripada USD60 bilion setahun hasil jualan metamfetamin. Keuntungan daripada jualan heroin pula bernilai USD10 bilion setahun dengan China sebagai pasaran terbesar.
+<P>
+Bagi membendung kegiatan penyeludupan dan pengedaran dadah, Perdana Menteri Malaysia keempat, Dr. Mahathir Mohamad melancarkan Falsafah Dasar Dadah Negara dengan mengisytiharkan dadah sebagai musuh nombor satu negara pada 19 Februari 1983.
+<P>
+Malaysia mewartakan akta bagi kesalahan penyalahgunaan dadah seperti Akta Dadah Berbahaya 1952, Akta Penagihan Dadah (Rawatan dan Pemulihan) 1983 Pindaan 1998, Akta Dadah Berbahaya (Langkah-langkah Pencegahan Khas) 1985, Akta Dadah Berbahaya (Perlucutan Harta) 1988, dan Akta Racun 1952. Pusat serenti yang dikenali sebagai Pusat Pemulihan Penagih Narkotik (PUSPEN) turut dibangunkan di setiap negeri.
+<P>
+Kerajaan berusaha membanteras penyalahgunaan dadah dan jenayah dadah. Pada tahun 2018, penyalahgunaan dadah dan penagihan dadah serta bahan terlarang melibatkan
+130 788 orang. Pada tahun 2019, pula penyalahgunaan dadah dan penagihan dadah serta bahan terlarang melibatkan 142 199 orang. Pada tahun 2020, jumlah keseluruhan penyalahgunaan dan penagihan dadah serta bahan terlarang adalah sebanyak 128 325 orang.
+<P>
+Sindiket pengedaran dadah mengaut keuntungan yang lumayan hasil daripada jualan dadah. Malangnya, negara pula yang terpaksa menanggung kerugian kerana masyarakat terjebak dengan penyalahgunaan dadah dan penagihan dadah. Negara perlu memperuntukkan perbelanjaan yang tinggi bagi kos pemulihan penagih dadah, dan penyediaan serta penyelenggaraan pusat serenti.
+<P>
+Selain itu, negara juga terpaksa memperuntukkan kos yang tinggi bagi membanteras kegiatan penyeludupan dan pengedaran oleh sindiket dadah. Alangkah baiknya jika peruntukan tersebut dapat disalurkan untuk perkara yang lebih penting seperti pembangunan infrastruktur, ekonomi, kesihatan awam, dan pendidikan.
+$$42
+$$43
+<P>
+Elemen yang Mempengaruhi Kejayaan Perniagaan
+<P>
+Rocky Balboa sekurang-kurangnya akan tewas sekali dalam hampir semua siri filemnya. Namun begitu, dia tetap diangkat sebagai pahlawan. Mengapa? Jawapannya, penonton suka melihat dia bangkit semula; tidak berputus asa dan sentiasa cuba melakukan yang terbaik. Rocky sedar bahawa “perjuangan” ialah enjin untuk cerita yang hebat, katanya:
+$$44 
+<P>
+Pelanggan mahukan realiti. Hidup tidak akan selalu bahagia. Ada waktu sedih. ada waktu gembira. Kita tidak akan selalu menang. Ada kalanya, kita kecundang. Untuk menarik pelanggan agar jangan menceritakan kehebatan produk semata-mata, ceritakan juga kesusahan untuk sampai ke tahap itu.
+<P>
+Orang suka mendengar cerita suka duka, bukan gembira sentiasa. Kemudian, kita mampu bangkit dan berjaya. Itulah realiti. Fitrah hidup manusia, ada turun naik. Mengapakah banyak orang yang suka akan Steve Jobs? Hal ini mungkin disebabkan dia dipecat daripada syarikat yang ditubuhkannya sendiri. Namun begitu, adakah peristiwa tersebut mematahkan semangatnya atau menghalangnya?
+<P>
+Tidak! Dia terus membina Pixar. Dan, kemudian kembali beraksi menyelamatkan Apple yang hampir bankrap. Orang suka akan kisah wira yang kecundang pada awal, kemudiannya kembali bangkit mencipta kejayaan.
+<P>
+Apakah kaitan penyataan dan kisah ini dengan perniagaan? Tidak lain dan tidak bukan, kisah ini akan menjadi bahan utama bagi sebuah kisah yang hebat. Sebuah kisah perniagaan yang hebat mengandungi perjuangan, kegagalan dan ketahanan. Oleh itu, sama ada anda bercerita mengenai kehidupan ataupun perniagaan, pastikan anda memasukkan bahagian yang kental, iaitu tentang kegagalan dan kekalahan.
+<P>
+Kisah kegagalan dan kekalahan mengenai kehidupan atau perniagaan yang dikongsi akan menjadikan kejayaan lebih manis. Yang penting ialah ramuan dan format penceritaan yang paling berkesan untuk menarik pelanggan agar mengenali perniagaan anda.
+<P>
+Bangkit semula daripada kegagalan dan kerugian serta berusaha mencapai kejayaan merupakan matlamat dalam mana-mana perniagaan. Sentiasa ada turun naik, bersedia dengan segala kemungkinan, mudah menyesuaikan diri dalam persekitaran baharu, sering dilanda kerugian, namun semuanya tidak membunuh matlamat perniagaan anda.
+<P>
+Jatuh dan bangkit semula merupakan fitrah dalam perniagaan. Setiap usahawan perlu bijak menyesuaikan diri dalam persekitaran ekonomi dan sosial yang dinamik. Hanya dengan cara ini, daya tahan perniagaan mereka akan utuh. Ambil pengajaran daripada kisah dongeng Yunani, Procrustes iaitu seorang penyamun yang sering mengganggu masyarakat di sekitar wilayah Eleusis.
+<P>
+Procrustes akan memaksa setiap orang yang ditangkapnya berbaring di atas sebuah katil yang disediakannya. Procrustes akan memotong anggota badan mereka jika anggota badan mereka melebihi katil tersebut. Procrustes juga akan mengetuk anggota badan mangsanya dengan pengetuk agar anggota badan mereka yang lebih pendek daripada katil tersebut akan bertambah panjang.
+<P>
+Begitulah rutin kehidupan Procrustes sebelum dia dihukum bunuh oleh pemimpin tertinggi Yunani, Theseus. Kisah yang bukan sahaja terkenal dalam masyarakat Yunani, malah di seluruh dunia itu menciptakan simpulan bahasa, “Katil Procrustes”.
+<P>
+Simpulan bahasa ini merujuk sesuatu yang direka dengan cara yang tidak wajar atau ganas yang memaksa seseorang itu mematuhinya.
+<P>
+Dalam apa-apa perniagaan, seseorang peniaga atau usahawan harus bijak menyesuaikan diri dan perniagaan mereka dengan perubahan semasa. Menyesuaikan diri dengan perubahan bukanlah bermaksud menurut kehendak setiap tuntutan persekitaran baharu secara membuta tuli. Sebaliknya, hal ini bermaksud kebijaksanaan dalam mempertahankan keharmonian diri dalam realiti baharu. Tiada maknanya kita berubah mengikut persekitaran baharu sekiranya hati dan perasaan kita haru-biru.
+<P>
+Berniaga atau menjadi usahawan mestilah selalu gembira dan harmorni. Jika tidak lupakan sahaja. Selalu ingat akan kata-kata ini. "Confidence is not 'they will like me'. Confidence is 'I'll be fine if they don't’".
+<P>
+Selain sifat tidak putus asa dan pandai menyesuaikan perniagaan dengan pelbagai iklim ekonomi, seorang usahawan juga memerlukan kompetensi berfikir di luar kotak. Hal ini sangat penting untuk mencari penyelesaian pelanggan, mencipta peluang, dan membina inovasi dan kreativiti dalam perniagaan. Berfikiran logik sahaja belum memadai, seorang usahawan memerlukan kerangka pemikiran di luar kotak pemikiran normal.
+<P>
+Mari kita cuba masukkan enam ekor lebah dan enam ekor lalat ke dalam sebuah botol yang sama. Botol tersebut diletakkan secara melintang dengan dasarnya menghadap ke arah jendela yang
+$$45
+terbuka dan dijengah oleh sinar matahari. Kita akan melihat lebah-lebah tersebut berusaha keluar dengan melanggar dasar botol yang tiada jalan keluar hinggalah lebah-lebah itu mati kehausan atau kelaparan.
+<P>
+Sedangkan, lalat tidak sampai dua minit berlegar-legar di dalam botol, terus bergerak maju dan akhirnya berjaya keluar melalui leher botol ke arah yang bertentangan. Sifat semula jadi lebah yang lebih tertarik kepada cahaya kerana faktor kecerdasannya dan logiknya akan tewas dalam eksperimen ini.
+<P>
+Dalam eksperimen ini, dapat disimpulkan bahawa lebah mencari jalan keluar dari penjara berpandukan kawasan yang paling terang disinari cahaya. Oleh itu, lebah bertindak menurut naluri dan terus-menerus melakukan tindakan yang terlalu dipengaruhi oleh logik.
+<P>
+Bagi lebah, kaca jendela ialah “rahsia ghaib” yang tidak pernah ditemui. Lebah tidak mempunyai pengalaman dalam suasana yang tiba-tiba tidak dapat dimasuki atau ditembusi walaupun cahaya terang kelihatan. Walaupun lebah memiliki kecerdasan logik yang tinggi, tetapi keadaan ini menjadikan lebah semakin keliru dan tidak dapat memahami rintangan
+aneh tersebut.
+<P>
+Lebah ditewaskan oleh kecerdasan logiknya dalam menyelesaikan cabaran. Sedangkan lalat-lalat yang dungu, tanpa mengetahui logik, tanpa mempedulikan daya tarikan cahaya, mengibaskan sayapnya menggelepar ke sana ke mari, menemukan nasib baik yang sering menanti, dan mendapat keselamatan tatkala yang lebih pintar binasa kerana berusaha sampai akhir menemukan lubang untuk membebaskan diri.
+<P>
+Kehidupan yang sangat bergantung pada logik dan lurus kebiasaannya hanya menyekat kreativiti serta menghalang sifat dinamik untuk mencari penyelesaian melalui pilihan di luar kebiasaan. Elakkan daripada terikat dengan format logik dalam menguruskan perniagaan atau organisasi.
+<P>
+Seseorang usahawan harus lebih bersedia dengan pelbagai perkara yang berlaku secara tiba-tiba dan di luar jangka. Semua hal ini menuntut kognitif kita bertugas di luar kerangka biasa dan format logik. Setidak-tidaknya, contohi kepintaran logik lebah, tetapi sekali-sekala, contohi cara lalat berfikir boleh menyelamatkan perniagaan atau organisasi.
+<P>
+Dalam dunia perniagaan yang serba tidak menentu, seseorang usahawan harus lebih berhati-hati terhadap sanjungan dan memberikan perhatian yang serius terhadap kritikan jika mahu berjaya.
+<P>
+Begitu juga dengan usia. Logiknya, yang tua lebih dekat dengan kematian. Namun begitu, hakikatnya tidak begitu. Kematian tidak mengira usia, sama ada tua ataupun muda.
+<P>
+Ada masanya kita harus berhati-hati dengan logik. Hal ini demikian kerana
+$$46
+kehidupan sebenar bukanlah berkisarkan logik semata-mata. Usahawan atau ahli perniagaan yang bijak tidak mudah terperangkap dalam kepintaran logik. Mereka akan membaca tingkah laku pasaran serta bertindak di luar kerangka format biasa untuk membentuk strategi yang luar biasa. 
+<P>
+Berfikir di luar kotak atau di luar kebiasaan merupakan tugas utama seorang usahawan jika ingin berjaya. Kreativiti atau inovasi tidak akan muncul jika kita malas berfikir dan membaca. <P>
+Penulis teringat akan cerita Akio Morita, anggota pengasas Sony yang mengatakan dengan tegas, “Saya dapat mengarahkan seorang pekerja kilang supaya masuk kerja tepat pada pukul 7.00 pagi dan menghasilkan sesuatu. Walau bagaimanapun, saya tidak dapat mengarahkan seorang penyelidik atau jurutera supaya masuk kerja tepat pada pukul 7.00 pagi dan melontarkan satu idea kreatif.” 
+<P>
+Bagi mengupayakan pemikiran kreatif dan di luar kotak, ada kalanya tindakan pelik akan mendapat perhatian yang lebih berbanding dengan bertindak secara biasa atau biasa-biasa. Sebagai contohnya, jika anda berjalan-jalan di pusat beli-belah dengan mengenakan pakaian terbalik (tanpa sedar), anda pastinya menjadi perhatian ramai. Memanglah keadaan ini kelakar dan memalukan anda, tetapi inilah yang dikatakan lain daripada yang lain. 
+<P>
+Konsep ini sangat berkesan apabila diaplikasikan dalam perniagaan. Anda mungkin menjual air batu campur (ABC) sama seperti peniaga ABC yang lain. Namun, ABC yang anda jual diletakkan aiskrim. Maka, tidak mustahil sekiranya ABC yang anda jual lebih mendapat perhatian pelanggan. Walau bagaimanapun, untuk menjadi lain daripada yang lain, seseorang itu mestilah berfikiran kreatif dan kritis. Hal ini demikian kerana kita mesti memikirkan cara yang boleh memberikan kelainan terhadap perniagaan anda sama ada kelainan terhadap produk yang anda jual ataupun kelainan dari segi cara anda memasarkan produk sedia ada. 
+<P>
+Aspek kelainan ini merupakan langkah yang dapat menarik lebih banyak pelanggan sekali gus mempopularkan perniagaan anda. Siapa sangka daripada sekecil-kecil perniagaan boleh berkembang pesat hingga melayakkan anda bergelar jutawan? Semuanya tidak mustahil, bukan? 
+$$47
+<P>
+Melatih Jentera Organisasi Cabaran Pasca-COVID-19
+<P>
+Ekonomi global pada hari ini mengalami perubahan yang mencabar. Senarionya dilihat cukup berbeza berbanding dengan proses pemulihan ekonomi akibat kemelesetan ekonomi terdahulu, iaitu sebelum berlakunya pandemik COVID-19. Kini, keperluan industri juga berubah secara drastik, kesan perubahan kapasiti dan kekangan sosioekonomi pada peringkat individu dan komuniti.
+$$48
+<P>
+Kini, pekerja perlu kembali bekerja, kembali produktif dengan situasi diri dan organisasi yang terjejas, yang tergendala selama lebih dua tahun. Hakikatnya, keperluan untuk kembali menyemarakkan industri tidak lagi berada dalam persekitaran kerja yang sama, sekalipun orang yang kembali ke ruang kerja ialah individu yang sama. Semuanya memerlukan transformasi dan adaptasi!
+<P>
+Dalam hal ini, untuk kembali semula ke era sebelum pandemik, jawapannya hampir tidak mungkin. Perubahan ini bukan sahaja bersifat global dan berskala besar, tetapi juga meliputi pelbagai bidang dan sektor. Pada dasarnya, perubahan ini berlatarkan tiga sudut pandang yang utama, iaitu keupayaan ekonomi yang tergugat, penggunaan teknologi secara optimum dan perubahan gaya hidup berangkai akibat pandemik COVID-19.
+<P>
+Bagi mencapai sasaran ekonomi Malaysia berpendapatan tinggi, perancangan dan latihan tenaga kerja perlu diselaraskan. Hal ini diupayakan dengan mempertimbangkan pelbagai faktor yang saling berkait agar kita bersedia dan bergerak di landasan yang betul. Kita perlu memperhalus hubungan kesan-akibat yang wujud di sekeliling kita dan impaknya secara holistik dalam dimensi hari ini dan akan datang. 
+<P>
+Bagi mencapai hasrat Transformasi Nasional pada tahun 2050 (TN50), semua pihak perlu mempertimbangkan situasi dan kapasiti pemulihan dengan arus perkembangan pendidikan negara dan kemajuan teknologi yang menyumbang kepada peningkatan keupayaan modal insan.
+<P>
+Dalam usaha memaksimumkan keupayaan modal insan sedia ada, kita seharusnya mula bersifat lebih terbuka untuk mengetengahkan ahli organisasi yang berpotensi untuk membuka ruang baharu yang berdaya saing secara telus dan saksama. Mungkin aspirasi perubahan pasca-pandemik COVID-19 yang bersifat kritikal ini menjadi petunjuk masa yang terbaik untuk mengubah amalan pengurusan agar tidak lagi bersandarkan budi bicara, tetapi berpaksikan kecekapan, integriti dan ketelusan.
+<P>
+Secara khususnya, kini latihan berterusan yang diberi kepada ahli organisasi perlu lebih seimbang mencakupi segmen keperluan sasaran peningkatan yang dikehendaki. Jika perancangan yang dibuat pada peringkat makro dipandu dengan pemerkasaan masyarakat menjelang TN50, maka perancangan pada peringkat mikro lebih mencabar. Perancangan inklusif dapat dicapai dengan kaedah mengenal pasti latihan berstruktur, sistem ganjaran kompetitif, perancangan penggantian, dan laluan kerjaya individu yang jelas.
+<P>
+Keperluan Latihan dalam Organisasi
+<P>
+Dalam sesebuah organisasi, sumber utama yang paling penting ialah tenaga kerja. Untuk mencapai visi, matlamat dan objektif sesebuah organisasi, tenaga pekerja mahir, berpengalaman dan berpengetahuan dalam bidang yang diceburi amat diperlukan. Namun begitu, perlu diingat bahawa kemahiran, pengalaman dan pengetahuan tidak datang secara kebetulan tanpa diusahakan dengan perancangan yang betul.
+<P>
+Dalam persaingan memenuhi keperluan industri, pekerja perlu dilatih sama ada melalui latihan sebelum memasuki alam pekerjaan ataupun latihan dalaman sepanjang tempoh perkhidmatan. Tidak cukup dengan pengetahuan atau kemahiran sedia ada, individu itu perlu menjalani latihan demi latihan bagi memastikan keupayaan diasah sebaik-baiknya. Tanpa latihan secara berterusan, bakat dan kebolehan individu akan statik dan akhirnya jumud ditelan oleh perubahan masa, teknologi, pasaran, dan pelbagai sumber.
+<P>
+Latihan yang relevan dan konsisten dapat membantu pekerja meningkatkan prestasi dan kecekapan di tempat kerja. Berdasarkan laporan HRD Corp, hingga bulan Mei 2021, latihan berkaitan dengan keselamatan dan kesihatan pekerja mendahului senarai relevan dengan keperluan industri, diikuti oleh latihan berkaitan dengan kualiti dan produktiviti, teknologi maklumat dan komunikasi, dan pengurusan sumber manusia.
+<P>
+Pada masa yang sama, sektor industri yang kini beralih kepada era Revolusi Industri 4.0 dilihat sebagai transisi penting. Sebanyak 40% latihan organisasi disasarkan kepada kemahiran berteraskan
+$$49
+revolusi industri meliputi data raya, kecerdasan buatan, realiti terimbuh atau augmented reality (AR) dan pembelajaran mesin (machine learning).
+<P>
+Kepentingan Menyediakan Latihan
+<P>
+Isu keperluan pakar sememangnya relevan apatah lagi apabila negara mencapai tahap kemajuan yang semakin tinggi. Isu tenaga berkepakaran tinggi sinonim dengan keperluan industri yang berkembang ke arah berpendapatan tinggi. Tenaga kerja ini menentukan tahap inovasi, kepimpinan dan budaya kerja yang terbentuk secara kolektif. Jika dilihat dari perspektif makro, kepakaran akan membina daya saing secara berkelompok dan harus terjaga bagi mencapai reputasi yang bersifat kumulatif.
+<P>
+Secara purata, kebanyakan organisasi yang mempunyai lebih daripada 100 orang pekerja akan memperuntukkan antara 2% hingga 5% daripada peruntukan bagi tujuan latihan. Jurnal ilmiah terbitan Wiley pada tahun 2014 menyiarkan kajian berkaitan dengan tingkah laku organisasi ke atas 260 buah organisasi di pelbagai sektor di Korea untuk melihat perkaitan antara peruntukan perbelanjaan latihan sebagai satu pelaburan tetap dalam organisasi yang memberikan kesan langsung kepada produktiviti dan inovasi.
+<P>
+1. Orientasi pekerja baharu
+<P>
+Latihan merupakan satu unsur persediaan mental dan fizikal yang penting kepada pekerja baharu. Melalui latihan, pekerja baharu mampu menyesuaikan diri dengan proses kerja organisasi dengan lebih cepat dan mampu menangani sebarang jurang kemahiran mereka dengan lebih cekap. Malah, beberapa sektor atau kerjaya yang menekankan kriteria atau kelayakan yang mensyaratkan latihan atau kursus dari satu tahun hingga tiga tahun sebagai percubaan kepada pekerja sebelum diserapkan sebagai pekerja mahir atau pekerja tetap.
+<P>
+2. Menangani kelemahan 
+<P>
+Kelulusan akademik tidak menjamin kemahiran individu bagi memenuhi kesesuaian dan kehendak sesebuah organisasi. Oleh itu, latihan spesifik berdasarkan bidang yang diceburi amat diperlukan. Melalui latihan dan pembangunan kendiri, individu tersebut mampu memperbaik kekurangan mereka sekali gus menaik taraf kemahiran dan pengetahuan mereka.
+<P>
+3. Penambahbaikan prestasi 
+<P>
+Jika kelemahan diatasi, prestasi pekerja akan bertambah baik. Latihan dan pembangunan sumber manusia mampu menguatkan kekuatan pekerja dan memperoleh set kemahiran baharu. Oleh itu, sesebuah organisasi perlu mewujudkan keperluan latihan dan pembangunan untuk menetapkan sasaran kepada individu terpilih.
+Sebagai contohnya, dalam organisasi penulis, setiap jabatan menyasarkan kumpulan latihan. Latihan biasanya adalah berkaitan dengan pembangunan produk, latihan soal
+jawab dan pengurusan profesional.
+<P>
+4. Kepuasan pekerja 
+<P>
+Sesebuah organisasi yang melabur dalam sektor latihan dan pembangunan sumber manusia umumnya cenderung mempunyai pekerja yang berpuas hati. Walau bagaimanapun, latihan itu mestilah relevan dan konsisten. Usaha ini akan menjadi sia-sia jika latihan pembangunan yang diharapkan menjadi sesuatu yang membosankan. Pekerja pula seolah-olah dipaksa untuk menghadirinya.
+<P>
+5. Peningkatan produktiviti 
+<P>
+Dalam landskap ekonomi yang berkembang pesat pada hari ini, produktiviti bukan sahaja bergantung pada pekerja, tetapi juga teknologi yang digunakan. Latihan dan pembangunan merupakan elemen penting yang membantu dalam pemerolehan maklumat terkini dalam kalangan pekerja dengan teknologi baharu, menggunakan bahan sedia ada dengan lebih baik dan membuang bahan yang lapuk.
+<P>
+6. Dorongan kendiri 
+<P>
+Pekerja yang menghadiri sesi latihan yang betul memerlukan penyeliaan dan bimbingan yang minimum. Latihan untuk membangunkan set kemahiran yang diperlukan membolehkan pekerja menangani tugasan secara bebas. Tindakan ini juga membolehkan penyelia dan pengurusan memberikan tumpuan kepada bidang yang lebih mendesak.
+<P>
+Manfaat Latihan kepada Pekerja
+<P>
+Pekerja yang menerima latihan akan memperoleh banyak kelebihan. Antara kelebihan tersebut adalah seperti yang berikut:
+<P>
+1. Meningkatkan semangat pekerja
+<P>
+Latihan akan membantu pekerja mendapat jaminan kerja dan kepuasan kerja. Jika pekerja berpuas hati dan mempunyai semangat
+$$50
+yang tinggi, mereka akan dapat menyumbang kepada kejayaan organisasi. Malah, isu ketidakhadiran dan pusing ganti pekerja juga semakin berkurangan.
+<P>
+2. Mengurangkan penyeliaan 
+<P>
+Pekerja yang terlatih dengan baik akan mengenali pekerjaannya dengan baik dan kurang memerlukan penyeliaan. Oleh itu, pembaziran masa dan usaha akan berkurangan.
+<P>
+3. Mengurangkan kemalangan
+<P>
+Kesilapan mungkin berlaku jika pekerja kurang pengetahuan dan kemahiran untuk
+melakukan kerja tertentu. Semakin terlatih seseorang pekerja, semakin kurang peluang untuk berlaku kemalangan dalam pekerjaan dan semakin mahir pekerja itu.
+<P>
+4. Memberikan peluang kenaikan pangkat 
+<P>
+Pekerja yang mahir dan cekap semasa latihan, lebih layak untuk kenaikan pangkat. Hal ini secara tidak langsung menjadikan pekerja itu aset kepada organisasi.
+<P>
+5. Meningkatkan produktiviti 
+<P>
+Latihan dapat meningkatkan kecekapan dan produktiviti pekerja. Pekerja yang terlatih menunjukkan prestasi dari segi kuantiti dan kualiti. Jika pekerja dilatih dengan betul, pembaziran masa, wang dan sumber akan berkurangan.
+<P>
+Lazimnya, latihan yang diberi kepada pekerja dalam sesebuah organisasi melibatkan latihan semasa kerja dan latihan di luar kerja. Latihan semasa kerja diberi kepada pekerja dalam tugas atau kerja sehari-hari. Kaedah latihan ini mudah dan kos efektif. Pekerja yang tidak mahir dan separa mahir boleh dilatih dengan baik dengan menggunakan kaedah latihan tersebut. Pekerja dilatih dalam senario kerja sebenar. Moto latihan semasa kerja ialah "belajar melalui pengalaman." Kaedah latihan semasa kerja antaranya termasuklah giliran kerja, bimbingan, kenaikan pangkat dalam status “sementara”, dan sebagainya.
+<P>
+Sementara itu, latihan di luar kerja diberi kepada pekerja baharu. Kaedah latihan di luar kerja, antaranya termasuklah bengkel, seminar, persidangan, dan sebagainya. Kaedah latihan ini mahal dan berkesan jika sejumlah besar pekerja perlu dilatih dalam tempoh yang singkat.
+<P>
+Kepentingan melatih pekerja tidak boleh dipandang remeh. Latihan membantu melengkapkan tenaga kerja dengan kemahiran yang mereka perlukan untuk melakukan kerja mereka dengan berkesan. Melatih pekerja akan membuka lebih banyak ruang dan peluang untuk meningkatkan kualiti kerja mereka dan meningkatkan produktiviti di seluruh organisasi. Oleh hal yang sedemikian, latihan pekerja yang berkesan sangat
+penting dan membawa pelbagai kebaikan kepada organisasi anda.
+<P>
+Latihan yang bersasar dan mengikut kesesuaian khalayak sasaran, sama ada pasukan jualan, pengurusan ataupun kakitangan perkhidmatan bukan sahaja mampu untuk meningkatkan kesetiaan, kepuasan dan komitmen para pekerja, tetapi juga dapat mengajar kemahiran kepimpinan yang penting, menetapkan piawaian untuk organisasi yang memberikan kesan kepada seluruh tenaga kerja. Setiap pekerja pada setiap peringkat akan mendapat manfaat daripada latihan. Ibarat, menuntut ilmu hingga sampai
+ke liang lahad.
+<P>
+Begitulah kita mengaplikasikan pembelajaran dan latihan dalam ruang lingkup kehidupan pada hari ini melalui pembelajaran dan latihan. Walaupun ada kalanya pembelajaran dan latihan yang kita lalui pada hari ini menggunakan platform digital, tetapi, pastikan pembelajaran dan latihan ini menepati keperluan ilmu semasa yang benar-benar diperlukan dan bermanfaat.
+<P>
+Penulis merupakan pensyarah kanan di Fakulti Ekonomi Perniagaan, Universiti Malaysia Sarawak (UNIMAS).
+$$51
+<P>
+Di Tepi Tubir Kemelesetan?
+<P>
+Pada tahun 2020, akibat penularan virus korona yang kemudiannya dikenali sebagai COVID-19, banyak negara yang terjebak dalam kemelesetan ekonomi, kecuali China dan Vietnam yang masih mampu mencatatkan pertumbuhan. Pandemik terburuk pada abad ini tidak memerlukan masa yang lama untuk memudaratkan ekonomi global. Hal ini demikian kerana tatkala pandemik ini semakin mengganas pada bulan Ogos, sebuah demi sebuah negara mengumumkan bahawa Keluaran Dalam Negara Kasar (KDNK) masing-masing bagi suku kedua tahun 2020 yang menunjukkan kemelesetan memang tidak dapat dielakkan lagi.
+$$52 
+<P>
+Banyak negara serantau yang mengalami penguncupan pada suku kedua, antaranya termasuklah Singapura (-13.2%), Filipina (-16.5%) dan Indonesia (-5.3%), kemelesetan kali pertama sejak krisis kewangan Asia dari tahun 1997 hingga tahun 1998, Korea Selatan (-2.9%), dan Taiwan (-0.7%). Sementara itu, negara Thai yang banyak bergantung pada industri pelancongan menguncup sebanyak 12.2% bagi tempoh yang sama – terbesar sejak tahun 1998 yang mencatatkan penguncupan sebanyak 12.5% dalam suku kedua akibat krisis kewangan Asia.
+<P>
+Negara beraja itu dianggap terjebak dalam kemelesetan berikutan penguncupan sebanyak 0.3% pada suku keempat tahun 2019 dan mengecut sebanyak 2.5% pada suku pertama tahun 2020. Malaysia seperti yang dilaporkan oleh Bank Negara Malaysia pada 14 Ogos 2020, merosot sebanyak 17.1% pada suku kedua tahun 2020. Dalam kalangan negara serantau yang dinyatakan itu, Malaysia mencatatkan penguncupan yang paling ketara, tetapi belum boleh dianggap terbenam dalam kancah kemelesetan. Hal ini demikian kerana pada suku pertama, Malaysia mencatatkan pertumbuhan sebanyak 0.7%, meskipun rendah.
+<P>
+Pada suku keempat tahun 2020, ekonomi Malaysia mengecut sebanyak 3.4%, menandakan penguncupan terbesar berbanding dengan kemerosotan sebanyak 2.6% yang dicatatkan pada suku ketiga. Semua sektor ekonomi kecuali sektor pembuatan, mencatatkan pertumbuhan negatif pada suku keempat itu.
+<P>
+Sektor pembinaan di samping perlombongan (13.9%) dan pengkuarian (10.6%) merupakan sektor yang paling terkesan dengan penguncupan pertumbuhan digit berganda. Bagi tahun 2020 secara keseluruhan, KDNK Malaysia menyusut sebanyak 5.6%, kemerosotan terbesar sejak penyusutan sebanyak 7.4% pada tahun 1998.
+<P>
+Sementara itu, ekonomi negara Thai menguncup dengan pantas dalam masa lebih dua dekad, menggambarkan pelancong dan eksport yang berkurangan kerana COVID-19. KDNK sebenar negara Thai menyusut sebanyak 6.1% pada tahun 2020 berbanding dengan tahun sebelumnya.
+<P>
+Ekonomi Singapura menguncup sebanyak 5.4% pada tahun 2020 berbanding dengan pertumbuhannya sebanyak 1.3% yang dicatatkan pada tahun 2019. Sektor pembuatan berkembang sebanyak 7.3%, pulih daripada penguncupan sebanyak 1.5% pada tahun 2019.
+<P>
+Ekonomi Filipina yang menguncup sebanyak 8.3% pada suku keempat tahun 2020, mengakibatkan penguncupan sebanyak 9.5% pada keseluruhan tahun itu. Ekonomi Indonesia yang dipukul teruk oleh COVID-19 menyaksikan KDNK negara itu jatuh sebanyak 2.07%, penguncupan pertama sejak krisis kewangan Asia pada tahun 1998. Pada tahun 2019, KDNK Indonesia tumbuh sebanyak 5%.
+<P>
+Pada tahun itu juga, ekonomi Jepun mengecut sebanyak 4.8%, penguncupan pertama sejak tahun 2009. Korea Selatan pula mencatatkan penguncupan pertama dalam masa 22 tahun akibat pandemik COVID-19 dengan KDNK sebenar menguncup sebanyak 1.0% pada tahun 2020 dari tahun 2019.
+<P>
+Menurut anggaran Organisasi untuk Kerja Sama Pembangunan Ekonomi atau Organisation for Economic Cooperation and Development (OECD), ekonomi Amerika Syarikat (AS), Jepun, Jerman, Perancis, dan Britain merosot pada tahun 2020. Ekonomi AS dipercayai merosot sebanyak 3.7%, Jepun (5.3%), Jerman (5.5%), Perancis (9.1%), dan Britain (11.2%) pada tahun 2020.
+<P>
+KDNK dalam Kesatuan Eropah yang terdiri daripada 27 buah negara anggota, menguncup sebanyak 4.8% pada bulan Disember 2020 berbanding dengan tahun sebelum ini, berikutan dengan pertumbuhan negatif sebanyak 4.2% pada suku ketiga tahun 2020. Sementara itu, pejabat statistik Kesatuan Eropah, iaitu Eurostat memaklumkan bahawa menurut anggaran kilat awalannya, KDNK dalam 19 buah negara yang berkongsi mata wang euro jatuh sebanyak 5.1% pada tahun 2020 berbanding dengan tahun sebelumnya. Ekonomi zon euro menguncup kurang daripada yang dijangkakan pada suku keempat tahun 2020
+di tengah-tengah sekatan keluar masuk yang dicetuskan oleh pandemik COVID-19.
+<P>
+China hanya satu-satunya negara utama yang mencatatkan pertumbuhan positif pada
+tahun 2020, iaitu sebanyak 2.3%, zon euro jatuh sebanyak 6.8% dengan kemerosotan teruk
+bagi Perancis (-6.8%) dan Sepanyol (-11%). Manakala, United Kingdom (-9.9%). Dalam kalangan negara pasaran sedang muncul, India jatuh sebanyak 7.4%, Mexico (-8.5%),
+Afrika Selatan (-7.2%), dan Argentina (-10.5%).
+<P>
+Hanya dalam beberapa bulan pandemik COVID-19 melanda dunia, banyak kerajaan yang memperkenalkan pakej rangsangan ekonomi masing-masing. Misalnya, Malaysia di tengah-tengah pergolakan politik memperkenalkan Pakej Rangsangan Ekonomi Wawasan 2020 bernilai RM20 bilion.
+<P>
+Jepun mengumumkan langkah rangsangan fiskal terbesar, iaitu sebanyak 21% KDNKnya seperti pada akhir bulan Julai 2020. Pakej rangsangan ekonomi AS adalah sebanyak 13.2% KDNKnya, KDNK India adalah sebanyak 6.9% dan KDNK China adalah sebanyak 7%.
+<P>
+Selepas pakej rangsangan yang pertama itu, Malaysia memperkenalkan empat pakej rangsangan ekonomi, iaitu Prihatin, Prihatin Perusahaan Kecil dan
+$$53
+Sederhana: Tambahan, Penjana, dan Kita Prihatin yang bernilai RM305 bilion. Pakej rangsangan ini menunjukkan kesan positif. KDNK Malaysia menunjukkan tanda pemulihan, meningkat daripada -28.6% pada bulan April kepada -3.2% pada bulan Jun 2020.
+<P>
+Tabung Kewangan Antarabangsa atau International Monetary Fund (IMF) menganggarkan pakej rangsangan kumulatif yang diperkenalkan sebagai respons terhadap krisis ekonomi yang berpunca daripada pandemik COVID-19 mencecah USD18 trilion secara global pada tahun 2020.
+<P>
+IMF dalam Fiscal Monitor 11 September 2020 menunjukkan defisit fiskal keseluruhan diunjurkan pada -13.3% KDNK bagi ekonomi maju, -10.3% bagi pasaran sedang muncul dan ekonomi pendapatan sederhana, dan 5.7% bagi negara membangun pendapatan rendah. Perbelanjaan fiskal disebabkan pandemik COVID-19 secara global berjumlah USD11.7 trilion.
+<P>
+Dengan pelaksanaan pakej rangsangan, banyak negara, termasuklah Malaysia dijangkakan keluar daripada kemelesetan dan seterusnya, menghindari kemurungan. Pasaran saham yang runtuh pada bulan Februari dan Mac 2020, kemudiannya melantun. Manakala, harga minyak mula meningkat tinggi. Vaksin yang diperkenalkan sejak bulan Disember 2020, yang sejak awal tahun 2021 diperoleh oleh orang ramai di banyak negara, dijangka akan menurapkan laluan pemulihan yang dibina melalui langkah rangsangan.
+<P>
+Ekonomi global tumbuh semula selepas penguncupan sebanyak 4.3% pada tahun 2020. IMF dalam ramalan World Economic Outlook (WEO) pada bulan Januari 2021, meramalkan pertumbuhan global bagi tahun itu adalah sebanyak 5.5%, 0.3 titik peratusan lebih tinggi daripada unjuran pada bulan Oktober 2020, dan sederhana, iaitu sebanyak 4.2% pada tahun 2022.
+<P>
+Peningkatan ini bagi tahun 2021 mencerminkan kesan positif sejak mula pemvaksinan
+di beberapa buah negara, selain sokongan terhadap dasar ekonomi pada akhir tahun 2020, seperti AS dan Jepun dan peningkatan yang dijangkakan dalam kegiatan intensif kontak. Walaupun pada tahun 2021, banyak negara yang mengalami pertumbuhan, dipercayai bahawa keadaan ini bukannya pemulihan, sebaliknya, lantunan. Hal ini demikian kerana sekiranya pemulihan, ekonomi sepatutnya kembali semula kepada keadaan prakrisis pandemik COVID-19. Tambahan pula, oleh sebab pertumbuhan yang berlaku itu dipacu oleh pakej rangsangan, maka ekonomi dijangka akan kehilangan rentaknya selepas pakej itu berakhir.
+<P>
+Jelaslah bahawa keriangan pada tahun lalu itu hanya bersifat sementara kerana pada tahun 2022 ini, bayang-bayang kemelesetan mula kelihatan. Satu daripada faktor penyebabnya ialah perang Ukraine. Tindakan Rusia menyerang Ukraine pada awal tahun ini bukan sahaja menjejaskan rentak pertumbuhan, tetapi juga dijangkakan mengheret banyak negara ke dalam kancah
+$$54 
+kemelesetan. Sejak akhir-akhir ini, banyak isu tentang genangan (stagnation), inflasi, dan stagflasi yang menunjukkan pesimisme tentang ekonomi global.
+<P>
+Sekurang-kurangnya setakat pertengahan tahun ini, dunia berhadapan dengan inflasi dan harga minyak yang tinggi di samping pasaran saham global yang memasuki wilayah pasaran bear, maka kemelesetan diramalkan tidak dapat dielakkan. Lebih-lebih lagi, AS mencatatkan pertumbuhan negatif pada dua suku tahun berturut-turut, yang dari segi teknik, menunjukkan bahawa negara itu berada dalam kemelesetan.
+<P>
+Pada tiga bulan pertama, KDNK AS mengecut pada kadar tahunan sebanyak 1.6%, manakala pada suku kedua, mengecut lagi pada kadar tahunan sebanyak 0.9%.
+Sementara itu, di China, hartanah yang gelembung mula meletus, menandakan ekonomi negara itu mula lemah.
+<P>
+Robert J. Barro dalam makalahnya, “Yes, the US Economy is Likely in Recession,” merujuk angka terbaharu daripada Biro Analisis Ekonomi Amerika Syarikat atau U.S. Bureau of Economic Analysis (BEA) yang menunjukkan bahawa ekonomi AS mengalami dua suku tahun berturut-turut pertumbuhan KDNK sebenar (terlaras inflasi) negatif, yang menurut takrif popular, kemelesetan.
+<P>
+Akan tetapi, ahli ekonomi mencatatkan bahawa apa-apa perisytiharan rasmi tentang kemelesetan AS, mesti berdasarkan Biro Penyelidikan Ekonomi Negara atau National Bureau of Economic Research (NBER) yang secara berhati-hati mentaksirkan pelbagai petunjuk makroekonomi bulanan yang diperhatikan sepanjang tempoh yang diperluas. Namun begitu, hujah Barro, pokok pangkalnya bahawa dengan pengumuman pada
+28 Julai 2022 tentang kemerosotan KDNK pada dua suku tahun, kita boleh berasa amat yakin bahawa ekonomi AS memasuki kemelesetan seawal tahun 2022.
+<P>
+Bank Dunia memotong ramalan pertumbuhan global tahunan kepada 2.9% pada 7 Jun 2022 daripada 4.1% pada bulan Januari 2022. Ekonomi global mungkin menuju ke arah pertumbuhan yang lemah dan harga yang meningkat, kombinasi toksik yang akan menguji kestabilan berbelas-belas buah negara yang masih terkial-kial untuk melantun daripada pandemik COVID-19.
+<P>
+Tidak berlaku sejak tahun 1970-an apabila kejutan minyak kembar mengesap pertumbuhan dan menaikkan harga, mencetuskan penyakit yang dikenali sebagai “stagflasi”. Kini, ekonomi global menghadapi cabaran sedemikian. Kesan pencerobohan Rusia terhadap Ukraine, memburukkan lagi keperlahanan secara global dengan memacu peningkatan harga pelbagai komoditi, merangsangkan inflasi. Pertumbuhan global pada tahun ini adalah kira-kira separuh daripada kadar tahunan tahun 2021 dan dijangkakan menunjukkan sedikit peningkatan pada tahun 2023 dan 2024.
+<P>
+Menurut Bank Dunia, hal ini akan menajamkan kemerosotan selepas lantunan pascakemelesetan yang ekonomi global alami dalam tempoh lebih daripada 80 tahun. Dan, situasi ini boleh menjadi teruk, bahkan semakin teruk sekiranya Perang Rusia–Ukraine meretakkan perdagangan global dan rangkaian kewangan atau meningkatkan harga makanan yang mencetuskan kekacauan sosial di negara pengimport.
+<P>
+Sementara itu, IMF dalam World Economic Outlook Update July 2022: Gloomy and More Uncertain, menonjolkan kesan signifikan tiga buah negara penjana ekonomi
+$$55
+utama dunia, iaitu AS, China dan Eropah. Menurut ahli ekonomi IMF, dunia mungkin tidak lama lagi hampir-hampir terjebak dalam kemelesetan global.
+<P>
+“Tinjauan terbaharu ini menjadi gelap secara signifikan sejak bulan April,” kata Pierre-Olivier Gourinchas, Kaunselor dan Pengarah Penyelidikan IMF yang membayangkan bahawa kemelesetan akan berlaku hanya selepas dua tahun kemelesetan yang terakhir.
+<P>
+Ramalan garis dasar bagi pertumbuhan global menunjukkan keadaan perlahan daripada 6.1% pada tahun lalu kepada 3.2% pada tahun 2022, iaitu – 0.4% lebih rendah daripada ramalan Outlook yang lalu yang dikemaskini pada bulan April. Dengan inflasi lebih tinggi daripada yang dijangkakan, terutamanya di AS dan ekonomi Eropah, maka keadaan kewangan global semakin ketat.
+<P>
+Berdasarkan tinjauan IMF itu, di AS, kuasa beli isi rumah dan dasar monetari yang semakin ketat akan menyebabkan pertumbuhan jatuh kepada 2.3% pada tahun 2022 dan kepada 1% pada tahun 2023. Keperlahanan China adalah lebih teruk daripada yang dijangkakan, apatah lagi di tengah-tengah penularan pandemik COVID-19 dan sekatan keluar masuk dengan kesan negatif daripada pencerobohan Rusia terhadap Ukraine yang berterusan.
+<P>
+Tambahan pula, sekatan keluar masuk seterusnya dan krisis hartanah yang semakin mendalam di China menyebabkan pertumbuhan jatuh kepada 3.3% pada tahun ini – kadar yang paling perlahan dalam tempoh lebih daripada empat dekad, tidak termasuk pandemik.
+<P>
+Di zon euro pula, pertumbuhan disemak semula, jatuh kepada 2.6% pada tahun 2022 dan kepada 1.2% pada tahun 2023, menunjukkan limpahan Perang Rusia–Ukraine dan dasar monetari yang lebih ketat. “Akibatnya, output global menguncup pada suku kedua tahun ini,” kata Gourinchas.
+<P>
+“The Global Recession Drum Beat is Getting Louder,” demikian tajuk berita Reuters pada
+28 Julai 2022. Kadar faedah yang semakin tinggi dan ketara, inflasi dan krisis tenaga yang berpanjangan membawa kepada keyakinan bahawa ekonomi dunia menuju ke arah kemelesetan yang tidak disekat.
+<P>
+Pertumbuhan global boleh perlahan kepada 2% pada tahun 2023 yang bermaksud kemelesetan. Hal ini memandangkan pertumbuhan penduduk dan keperluan negara miskin bagi pengembangan yang lebih pantas.
+<P>
+Tatkala gendang kemelesetan semakin kuat dipalu, ekonomi Malaysia berkembang sebanyak 8.9% pada suku kedua tahun 2022. Kadar ini mengatasi jangkaan, yang menjangkakan pertumbuhan sebanyak 6.7%. Pertumbuhan suku kedua ini lebih tinggi jika dibandingkan dengan suku pertama yang pertumbuhannya adalah sebanyak 5%, menjadikan pertumbuhan KDNK pada bahagian pertama tahun ini adalah sebanyak 6.9%.
+<P>
+Pada masa yang sama, timbul persoalan. Adakah pertumbuhan yang kuat ini mapan? Mampukah Malaysia berdepan dengan perubahan global?
+<P>
+Dari sudut positif, pertumbuhan suku kedua dipacu oleh permintaan domestik yang tinggi. Maka, Malaysia dijangkakan mampu menghadapi kejutan luar. Walau bagaimanapun, disebabkan wujudnya pesimisme tentang ekonomi global, maka dikhuatiri bahawa kemelesetan tidak dapat dielakkan oleh banyak negara, termasuklah Malaysia.
+<P>
+Kemelesetan ekonomi global yang turut melibatkan tiga penjana ekonomi dunia, AS, China dan Eropah yang kelihatan terkehel, pastinya akan turut memberikan kesan kepada banyak negara di dunia. Dan, Malaysia tidak terkecuali.
+$$56 
+<P>
+Menyingkap Hubungan Malaysia dengan Iran 
+<P>
+Malaysia mengutamakan kepentingan nasional dan faedah jangka masa panjang dalam hubungan dengan Iran, meskipun negara tersebut seteru Arab Saudi. Umum mengetahui bahawa kedua-dua kuasa Asia Barat ini bermusuh.
+$$58 
+<P>
+Arab Saudi dan Iran sememangnya berseteru ke tahap yang kedua-duanya menaja pengembangan pengaruh kekuatan masing-masing melalui ketenteraan di Timur Tengah, terutamanya di Syria dan Yaman. Menyingkap sejarah hubungan Malaysia dengan Iran, hubungan tersebut bermula pada tahun 1970 apabila Kedutaan Malaysia dibuka di Tehran. Manakala, Kedutaan Iran di Malaysia pula dibuka pada tahun 1980. Sebelum itu, pada tahun 1968, Raja Iran bersama-sama delegasi perdagangan Iran melawat Malaysia.
+<P>
+Sementara itu, hubungan Malaysia dengan Arab Saudi terjalin sejak awal kemerdekaan negara kita. Hubungan yang terjalin antara Malaysia dengan Arab Saudi antaranya adalah berkaitan dengan ibadah haji dan umrah. Begitu juga hubungan antara Malaysia dengan Amerika Syarikat yang berseteru dengan Iran, tetapi bersekutu dengan Arab Saudi.
+<P>
+Pada tahun 2018, bekas Presiden Amerika Syarikat, Donald Trump, menarik diri secara unilateral daripada Perjanjian Nuklear 2015 dan mengenakan sekatan ekonomi ketat terhadap Iran hingga menyebabkan republik Islam itu menarik komitmennya
+di bawah perjanjian itu dan mula meningkatkan aktiviti nuklearnya.
+<P>
+Malaysia turut menerima kesan tindakan pemerintahan bekas Presiden Amerika Syarikat itu apabila disyorkan agar tidak mengadakan hubungan perdagangan dengan Iran. Ketika itu, Iran adalah antara rakan perdagangan terbesar Malaysia. Tiada peruntukan dalam Pertubuhan Bangsa-Bangsa Bersatu (PBB) yang menyatakan bahawa negara yang tidak berpuas hati dengan negara lain boleh menggunakan kaedah sekatan terhadap negara berkenaan dan menyekat negara yang ada kepentingan dengannya.
+<P>
+Malaysia kekal dengan pendirian untuk tidak memutuskan hubungan perdagangan dengan Iran. Pada masa yang sama, Malaysia kekal menjalinkan perdagangan dengan Amerika Syarikat bagi memastikan kelangsungan ekonomi. Sememangnya, pendekatan Malaysia dalam hubungan dengan Iran ibarat “Menarik rambut dalam tepung, rambut tidak putus, tepung tidak berselerak”.
+<P>
+Iran mempunyai populasi yang kedua terbesar di Timur Tengah dan Afrika Utara selepas Mesir dengan jumlah penduduk sebanyak 80 juta orang. Dari segi ekonomi, Iran merupakan negara yang kedua terbesar di Timur Tengah dan Afrika Utara selepas Arab Saudi.
+<P>
+Rizab gas Iran ialah yang kedua terbesar dunia. Manakala, rizab minyaknya pula ialah yang keempat terbesar dunia. Kesemua faktor tersebut dengan kedudukan Iran yang strategik dan kestabilan politik, menjadikan Iran lokasi yang menarik bagi pelaburan langsung asing dan rakan strategik perdagangan.
+<P>
+Iran sebelum ini mengumumkan keupayaannya menarik lebih daripada RM180 bilion sumber kewangan asing setiap tahun dengan kira-kira RM60 bilion menerusi pelaburan langsung asing. Banyak delegasi perdagangan melawat Iran susulan perjanjian nuklear pada bulan Julai 2015.
+<P>
+Perjanjian nuklear yang bersejarah itu menamatkan sekatan antarabangsa ke atas Iran, berkuat kuasa 16 Januari 2016. Malaysia sudah tentu tidak mahu melepaskan peluang ini dan berharap dapat meningkatkan hubungan perdagangan dua hala dengan Iran dari tahun ke tahun.
+<P>
+Hubungan perdagangan yang bermula ketika Malaysia mengeksport aluminum, tin dan
+getah asli ke Iran. Menurut laman sesawang Observatory of Economic Complexity (OEC), selepas Malaysia memperoleh kemerdekaan daripada British pada tahun 1957, Iran
+merupakan antara negara dunia terawal mendapatkan bekalan getah asli dari Malaysia.
+<P>
+Nilai dagangan import getah asli Iran dari Malaysia dianggarkan sekitar 447 000 atau 43% daripada keseluruhan nilai import dari Malaysia ketika itu. Sementara itu, Malaysia pula menjadi antara negara dunia yang mengimport minyak mentah dari Iran dengan
+nilai yang dianggarkan sekitar USD2.39 juta atau menyamai 62% daripada keseluruhan nilai dagangan import Malaysia dari Iran.
+<P>
+Kementerian Perdagangan dan Industri Antarabangsa menyenaraikan produk yang syarikat Malaysia boleh tawarkan kepada Iran, iaitu sektor minyak dan gas; bahan mentah, produk separa-siap, peralatan dan bekalan perindustrian, automotif dan komponen automotif, produk kimia, bahan pembinaan, peralatan perubatan, barangan getah, dan produk makanan.
+<P>
+Dari segi perkhidmatan yang boleh ditawarkan syarikat Malaysia ialah perkhidmatan berkaitan dengan minyak dan gas, kepakaran berkaitan dengan jentera dan teknologi pembaikan proses, penyelenggaraan, pembaikian, pengoperasian pesawat dan maritim, perkhidmatan berkaitan dengan lapangan terbang, kereta api, dan infrastruktur.
+<P>
+Selain itu, minyak sawit Malaysia menjadi tarikan utama kepada Iran. Iran merupakan pengimport terbesar minyak sawit Malaysia dalam kalangan negara di Timur Tengah dan bersedia untuk terus meningkatkan import minyak sawit dari Malaysia.
+<P>
+Pada tahun 2021, eksport minyak sawit Malaysia ke Iran dianggarkan sebanyak 320 000 tan. Iran merancang untuk meningkatkan import minyak sawit dari Malaysia hingga mencecah satu juta tan setiap tahun dalam usahanya memenuhi permintaan yang dijangkakan semakin bertambah beberapa tahun akan datang.
+$$59
+<P>
+Berdasarkan data terkini, Iran berada di kedudukan teratas dalam 10 buah negara Timur Tengah yang mengimport minyak sawit Malaysia. Perangkaan (berdasarkan gambaran keseluruhan eksport minyak sawit Malaysia ke Timur Tengah dari tahun ke tahun) menunjukkan Iran mengimport sebanyak 329 704 tan minyak sawit dari bulan Januari hingga Mei 2022. Jumlah ini mencatatkan lonjakan dalam tempoh yang sama, iaitu
+dari bulan Januari hingga Mei 2021. 
+<P>
+Iran turut bersedia menjadi hab Malaysia bagi pengedaran minyak sawit dan produk berasaskan sawit ke pasaran yang menguntungkan di negara Asia Barat dan
+Asia Tengah yang bersempadan dengannya. Iran menyatakan kepentingan minyak sawit dalam memenuhi penggunaan minyak dan lelemak negara berkenaan yang kini mencapai sejumlah 2.2 juta tan setiap tahun.
+<P>
+Kerajaan Iran memaklumkan bahawa kapasiti penapisan minyak sawit negara itu kini meningkat dua kali ganda. Manakala, industri pembungkusan mencatatkan pertumbuhan yang sangat memberangsangkan ketika ini. Malaysia perlu menggunakan peluang ini untuk menjadikan Iran sebagai hab pengeksport semula ke negara-negara rantau itu yang dianggarkan mencecah penggunaannya hingga 5.5 juta tan minyak dan lelemak setahun.
+<P>
+Dalam sektor pelancongan pula, Iran turut komited untuk mengukuhkan pelancongan dua hala antara Malaysia dengan Iran. Menurut Kedutaan Iran, pelancongan dengan dimensi budaya dan komprehensif, mewujudkan persefahaman bersama dalam kalangan negara
+Asia. Hal ini merupakan pendekatan terbaik dalam usaha membentuk hubungan masa depan yang cerah.
+<P>
+Selama dua dekad, Malaysia menjadi destinasi pilihan pelancong Iran yang mahu menikmati suasana negara yang indah dan penduduk yang mesra. Persamaan antara kedua-dua buah negara dilihat penting dalam membentuk hubungan positif untuk mempromosikan dan mengembangkan sektor pelancongan. Kerajaan Iran menjalankan usaha bersepadu
+bagi menarik pelancong di negara itu untuk melancong ke pelbagai destinasi di Malaysia.
+<P>
+Dengan mengambil kira suasana terbaharu perkembangan Perjanjian Nuklear 2015 yang masih tiada kesudahannya, ditambah pula dengan Iran yang kini berhadapan dengan sekatan ekonomi, tetapi dibenarkan untuk meneruskan aktiviti perdagangan dengan negara-negara terpilih, Malaysia seharusnya mengambil peluang dengan sebaik-baiknya untuk terus menjalinkan hubungan perdagangan dengan Iran.
+<P>
+Apa-apa yang terakam dalam sejarah kedua-dua buah negara perlu dikekalkan dan diciptakan. Termeterainya persetujuan baharu dalam isu nuklear antara Iran dengan negara kuasa besar dunia, mewujudkan potensi yang besar bagi Iran untuk mencapai kemajuan dalam semua bidang.
+<P>
+Iran memiliki keupayaan besar untuk berurus niaga dan boleh memberikan peluang unik kepada para pemain industri dari Malaysia dalam sektor ekonomi. Kedudukan Iran dari segi geografi yang baik selain memiliki sumber tenaga yang besar, membolehkannya menjadi pusat serantau perdagangan Malaysia di Asia Barat, Asia Tengah dan Eropah.
+<P>
+Kedudukan Malaysia dari segi geografi selain persamaan budaya dan agama, membolehkan Malaysia menjadi pusat serantau Iran di ASEAN atau Asia Pasifik.
+Faktor ini diharapkan dapat dimantapkan lagi pada masa depan. Boleh dikatakan Iran dan Malaysia bergerak ke arah yang sama dan kedua-dua buah negara dijangka dapat bekerjasama secara lebih rapat menerusi pelbagai platform antarabangsa seperti Pergerakan Negara-Negara Berkecuali atau Non-Aligned Movement (NAM) dan Pertubuhan Persidangan Islam atau Organization of Islamic Conference (OIC).
+<P>
+Malaysia dan Iran saling menghormati setiap keputusan yang diputuskan pada peringkat domestik masing-masing. Hal ini bertepatan dengan prinsip dan dasar luar Malaysia yang tidak mencampuri isu dalaman sesebuah negara.
+$$60 
+<P>
+Buat Duit dengan Menulis
+<P>
+Penulis pernah menghantar sebuah manuskrip kepada sebuah rumah penerbitan tempatan bertajuk “Menulis Rencana”. Namun begitu, apabila diterbitkan, buku berkenaan diberi judul Buat Duit dengan Menulis. Beberapa tahun kemudian, penulis menulis sebuah lagi buku. Penulis beri judul Buat Duit dengan Menulis Buku. Malah, penulis Nimoz TY pernah menulis buku, Menjadi Penulis Jutawan.
+$$61
+<P>
+Persoalannya, bolehkah seseorang itu membuat duit dengan menulis? Dapatkah kegiatan penulisan menghasilkan pendapatan? Ya, dapatkah seseorang penulis menjadi jutawan dengan menulis?
+<P>
+Penulis difahamkan ada novelis dan penulis buku di Malaysia yang menjadi jutawan. Hal ini mungkin kerana mereka merupakan penulis prolifik. Mungkin juga buku mereka laris di pasaran.
+<P>
+Dalam hal ini, penulis akan lebih beruntung jika karya berkenaan diterjemahkan ke dalam banyak bahasa dunia atau diadaptasi menjadi drama, filem dan sebagainya.
+<P>
+Bayangkan pendapatan yang diraih oleh R.L Stine yang menulis 80 buah buku dengan jualan melebihi 250 juta atau Enid Blyton yang meninggal dunia pada tahun 1968, tetapi bukunya terus diterbitkan dan dibaca hingga kini.
+<P>
+Beliau menulis 700 tajuk buku kanak-kanak. Dalam keadaan demikian, mereka biasanya menerima banyak royalti daripada buku yang laris terjual.
+<P>
+Azizi Ali yang banyak menulis buku tentang pengurusan kewangan dalam bukunya Jutawan Ekstrem! berkata, “Walaupun saya dapat duit yang banyak sebagai seorang juruterbang, tetapi duit yang saya dapat daripada hasil penulisan amat menakjubkan. Kewangan saya melonjak tinggi melalui pendapatan penulisan. Bukan saya nak cakap besar, tetapi saya boleh bersara daripada berkhidmat sebagai juruterbang pada hari ini jika saya mahu. Saya boleh bersara.”
+<P>
+Ya, hampir semua orang dapat menulis, tetapi bukan semua orang dapat menjadi penulis yang hebat. Apatah lagi penulis usahawan yang dapat menjadikan penulisan sebagai wadah untuk menjanakan pendapatan. Selain memberikan keseronokan dan kebahagiaan
+serta dapat menjulangkan nama, penulisan juga memungkinkan seseorang penulis menjadi kaya.
+<P>
+Pada tahun 1994, penulis novel sejarah, Abdul Latip Talib dipetik berkata, “Jadi penulis tak boleh jadi kaya”. Namun, 20 tahun kemudian, beliau berkata, “Keadaan sudah banyak berubah apabila novel-novel Melayu mula diminati ramai. Pada masa ini, sudah banyak penulis di Malaysia yang menjadi kaya dengan menulis. Dalam kalangan penulis PTS, jualan buku mereka ada yang mencapai lebih RM1 juta.”
+<P>
+Siapakah penulis terkaya di Malaysia? Mungkin anda dapat mengagak siapakah penulis jutawan di Malaysia? Ada orang yang mengatakan bahawa sekurang-kurangnya 15 orang penulis di Malaysia sudah menjadi jutawan. Adakah ini angka yang dapat dibanggakan daripada sekian banyak penulis yang ada di negara ini?
+<P>
+Pada tahun 2006, Helmi pernah mengatakan bahawa di Malaysia ketika itu, sekurang-kurangnya terdapat 10 orang penulis yang mendapat RM200 000.00 setahun,
+sekurang-kurangnya 20 orang memperoleh RM100 000.00 setahun, dan 25 orang meraih RM50 000.00 setahun, dan ratusan orang memperoleh sekurang-kurangnya RM15 000.00 setahun. Mereka ini tentunya penulis buku teks, novel, buku agama, dan buku motivasi.
+<P>
+Memang banyak penulis di Indonesia yang kaya-raya dengan hasil penulisan.
+<P>
+Misalnya, Andrea Hirata, penulis terlaris yang terkenal dengan novel Laskar Pelangi yang kemudiannya difilemkan. Yang turut termasuk dalam senarai ini ialah Habiburahman El Shirazy, penulis novel keagamaan yang menghasilkan Ayat-ayat Cinta dan Ketika Cinta Bertasbih. Karya beliau turut difilemkan.
+<P>
+Dalam hal yang sama, banyak penulis buku dan novel di luar negara yang kaya-raya. Antara penulis yang kaya-raya, termasuklah JK Rowling, Nicholas Sparks, John Grisham, Janet Evanovich, Ken Follett, Stephen King, Stephenie Meyer, dan James Patterson.
+<P>
+Forbes menyenaraikan JK Rowling sebagai penulis yang menerima bayaran paling tinggi di dunia pada tahun 2019 dengan anggaran pendapatan sekitar RM400 juta, peningkatan hampir 40% berbanding dengan pendapatan yang diraih oleh beliau pada tahun 2018.
+Dilaporkan, pengiraan Forbes itu bersandarkan jumlah royalti yang diterima oleh Rowling daripada perjanjian antara penulis dengan penerbit.
+<P>
+Hakikatnya, penulis menulis rencana untuk majalah dan akhbar sejak di Tingkatan Enam. Penulis semakin giat menulis ketika di Universiti Sains Malaysia (USM). Mengapakah penulis menulis? Pertama, memang kerana minat. Hal ini demikian kerana pensyarah dan tutor penulis merupakan sasterawan dan penulis terkenal. Mereka termasuklah novelis Sasterawan Negara Dato’ Shahnon Ahmad, penulis cerpen Dr. Fatimah Busu dan pengkritik sastera Profesor Ali Ahmad, dan penulis cerpen dan novel S. Othman Kelantan.
+<P>
+Kedua, penulis menulis kerana desakan keadaan. Maksudnya, penulis perlu menulis bagi menampung perbelanjaan di kampus selama empat tahun ketika mengikuti Kursus Kemanusiaan dengan Pendidikan.
+<P>
+Penulis mula menulis sejak bulan pertama di universiti pada tahun 1977. Jika dihitung, penulis menyumbangkan hasil penulisan selama 44 tahun, termasuklah kepada majalah yang diterbitkan oleh Dewan Bahasa dan Pustaka (DBP).
+<P>
+Penulis menulis pelbagai genre, antaranya termasuklah puisi, cerpen, cerpen
+kanak-kanak, kritikan, dan
+$$62
+rencana. Karya kreatif bukan kelebihan penulis. Setelah gigih mencuba, penulis menyedari bahawa penulis tidak berbakat dalam menghasilkan karya kreatif. Oleh hal yang demikian, penulis beralih angin dengan memberikan perhatian kepada penulisan esei, kritikan dan rencana.
+<P>
+Penulis juga cuba menulis buku, termasuklah buku rujukan pelajar dan biografi. Ketika
+di USM dari tahun 1977 hingga awal 1982, penulis sedar bahawa dengan menulis, penulis dibayar imbalan jasa atau honorarium. Sajak pertama penulis “Pelumba Desa” disiarkan dalam majalah Dewan Sastera. Sajak tersebut merupakan percubaan awal penulis menulis sajak.
+<P>
+Penulis sama sekali tidak menyangka bahawa sajak itu akhirnya disiarkan dalam majalah sastera berpestij yang diterbitkan oleh DBP. Yang penulis ingat ialah sajak berkenaan berkaitan dengan perjuangan seorang anak desa yang mengharungi pelbagai cabaran ketika di bangku sekolah hingga akhirnya berjaya menjejakkan kaki di menara gading. Penulis dibayar honorarium sebanyak RM25.00 untuk sajak itu.
+<P>
+Rencana penulis juga pernah disiarkan dalam majalah Dewan Masyarakat (terbitan DBP). Rencana itu berkisarkan sambutan Gawai Dayak di Sarawak. Penulis masih ingat, yang memberi galakan kepada penulis untuk menulis rencana kepada majalah itu ialah Almarhum Sasterawan Negara Datuk Abdullah Hussain, yang ketika itu menjadi Karyawan Tamu di USM.
+<P>
+Alangkah gembiranya penulis apabila menerima cek bernilai RM70.00. Wang tersebut dapat
+membantu penulis meneruskan kehidupan di universiti sekurang-kurangnya bagi tempoh setengah bulan. Ketika itu, nasi campur dan Coca-Cola (minuman yang penulis minati pada masa itu) hanya berharga sekitar RM1.00 hingga RM1.50.
+<P>
+Penulis juga kerap menulis untuk akhbar Berita Harian dan Berita Minggu dengan bayaran honorarium ketika itu begitu begitu besar bagi penulis. Menerima cek bayaran honorarium daripada DBP dan daripada majalah serta akhbar lain ketika itu begitu menggembirakan penulis.
+<P>
+Menulis rencana memang tidak sama jika dibandingkan dengan menulis buku. Meskipun penulis mula menulis buku ketika menjadi guru, tetapi penulis menjadi lebih serius menulis buku ketika menjadi pensyarah di
+$$63
+<P>
+Universiti Malaysia Sarawak sejak tahun 2000.
+<P>
+Bukan tidak ada penulis yang menjadikan kegiatan menulis untuk menghasilkan pendapatan. Mereka bergiat dalam pelbagai bidang penulisan, tidak kira genre kreatif atau bukan kreatif. Bagi golongan penulis ini, yang penting dapur perlu berasap jika mereka berkecimpung sepenuh masa dalam bidang penulisan.
+<P>
+Bukan tidak ada penulis yang menjadi jutawan kerana menulis novel dan menerbitkan
+buku hasil tulisan sendiri. Penulis difahamkan bahawa ada penulis yang diberi tanggungjawab untuk menulis buku biografi tokoh dan menerima bayaran (upah menulis) hingga RM250 000.00.
+<P>
+Dalam bidang penulisan di Malaysia, peratusan royalti yang biasanya dibayar kepada penulis adalah antara 7% hingga 20%, bergantung pada rumah penerbitan dan penulis. Bayangkan jumlah royalti yang anda peroleh jika buku anda meledak di pasaran. Oleh hal yang demikian, perkara yang amat penting ialah anda perlu menulis buku yang berkualiti, diminati ramai, mempunyai kelebihan tertentu, bersifat semasa, dan
+malar segar (jika boleh).
+<P>
+Menulis tiada jalan singkat. Jalannya berliku-liku dan penuh cabaran. Hanya yang sabar dan tekun dapat mengukir kejayaan hingga akhirnya muncul sebagai penulis usahawan.
+Anda perlu mempunyai cinta dan ketaasuban yang mendalam akan bidang penulisan. Anda harus mengamalkan sikap positif.
+<P>
+Membaca, menulis dan mengkaji merupakan tugas dan tanggungjawab anda. Ingat, Thomas J. Stanley dalam bukunya The Millionaire Mind pernah menyatakan bahawa banyak jutawan yang memberitahu beliau bahawa rahsia kejayaan mereka ialah cinta akan kerjaya atau perniagaan mereka. Memetik kata-kata Stanley, “Jika anda menyukai sepenuh hati
+apa-apa yang anda lakukan, anda mempunyai peluang yang amat cerah untuk mengukir kejayaan.”
+<P>
+Anggaplah menulis buku atau apa-apa sahaja genre penulisan sebagai satu kerjaya dan perniagaan yang memberikan pulangan yang lumayan jika ditekuni. Menulis tidak boleh dianggap hobi jika anda berjaya. Seperti bidang-bidang lain, penulisan juga mendambakan komitmen, kesungguhan, profesionalisme, dan kemahiran.
+<P>
+Memang penulisan merupakan sebuah petualangan intelektual yang tiada kesudahan. Bagi
+sesetengah pihak, imbalan materialnya sama sekali tidak sepadan dengan pengorbanan dari segi masa dan tenaga.
+<P>
+Memang benar, demikianlah jika anda tidak bijak menerokai potensi atau memanfaatkan peluang yang ada. Namun begitu, bagi yang tahu merebut peluang, mereka pasti dapat menjanakan pendapatan daripada kegiatan penulisan. Walaupun anda tidak kaya-raya dari segi material, tetapi anda mungkin kaya-raya dari segi ilmu dan kemahiran.
+<P>
+Dr. Jeniri Amir ialah Felow Kanan Majlis Profesor Negara. Beliau juga merupakan penulis prolifik dan penganalisis politik.
+$$64
+<P>
+
+
+
+
+[a]Abg Sam : 1-22
+Farah : 23-43
+Shue : 44-64
